@@ -1,0 +1,77 @@
+### EME
+Usually used to estimate contrast of an image, and it can evaluate naturalness and uniform lighting.
+ 
+**[nickname]** measure of enhancement (EME) or measure of improvement
+
+**[Reference]** _original: S. S. Agaian, K. Panetta, and A. M. Grigoryan, "A new measure of image enhancement," in Proc. Intl. Conf. Signal Processing Communication, 2000.
+		another representation (this is the one used in this implementation): S. S. Agaian, B. Silver, and K. A. Panetta, "Transform coefficient histogram-based image enhancement algorithms using contrast entropy," TIP, 2007._
+
+**C++:** float EME(const cv::Mat &**src**,const cv::Size **nBlocks**,const short **mode**=1)
+
+Parameters:
+* **src** - The source image.
+* **nBlocks** - Number of blocks at either x or y axis; this size should be odd since this is just like a filter as defined in the paper.
+* **mode** - 1: standard mode: use the local max and min to evaluate the eme; 2: ab mode: use BTC's a and b to represent a block's contrast
+
+Example:
+
+    float eme = EME(src,cv::Size(3,3),1);
+
+
+
+### TEN
+It is able to describe whether some artificial texture appear or not.
+
+**[nickname]** TEN
+
+**[Reference]** _L. Jiao, Z. Sun, and A. Sha, "Improvement of image contrast with local adaptation," in Proc. Intl. Conf. Multimedia and Informatin Technology, 2010._
+(this paper used this TEN in their paper, and the original one is published in 1970 as in their reference list)
+
+**C++:** float TEN(const cv::Mat &**src**)
+
+Parameters:
+* **src** - The source image.
+
+Example:
+
+    float ten = TEN(src);
+
+
+
+### AMBE
+Used to estimate the difference between two images (!!!the lower the better).
+
+**[nickname]** absolute mean brightness error (AMBE)
+
+**[Reference]** _N. Phanthuna, F. Cheevasuvit, and S. Chitwong, "Contrast enhancement for minimum mean brightness error from histogram partitioning," ASPRS Conf. 2009._
+
+**C++:** float AMBE(const cv::Mat &**src1**,const cv::Mat &**src2**)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+
+Example:
+
+    float ambe = AMBE(src1,src2);
+
+
+
+### PSNR
+Calculate image similarity by psnr. 
+
+**[nickname]** PSNR
+
+**C++:** float PSNR(const cv::Mat &**src1**,const cv::Mat &**src2**)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+
+Example:
+
+    float psnr = PSNR(src1,src2);
+
+
+
+
