@@ -1,4 +1,4 @@
-## medianfilter
+### medianfilter
 Filtering with median filter.
  
 **C++:** bool medianfilter(const cv::Mat &**src**,cv::Mat &**dst**,cv::Size **blocksize**)
