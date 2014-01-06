@@ -1,4 +1,3 @@
-***
 ## medianfilter
 Filtering with median filter.
  
@@ -9,5 +8,6 @@ Parameters:
 * **dst** - The destination image.
 * **blocksize** - Size of the considered neighborhood. Size should be odd value (unit: number of pixels).
 
-Example:<br>
-`medianfilter(src,dst,cv::Size(3,3));`
+Example:
+
+    medianfilter(src,dst,cv::Size(3,3));
