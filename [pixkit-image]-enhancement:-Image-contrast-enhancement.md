@@ -1,4 +1,4 @@
-## [local] LiuJinChenLiuLi2011
+### [local] LiuJinChenLiuLi2011
 Local contrast enhancement.
 
 **[nickname]** non-overlapped sub-blocks and local histogram projection based contrast enhancement (NOSHP)
@@ -16,7 +16,7 @@ Example:
 
 
 
-## [local] LambertiMontrucchioSanna2006			
+### [local] LambertiMontrucchioSanna2006			
 Local contrast enhancement, KimKimHwang2001 POSHE's improvement.
 		
 **[nickname]** cascaded multistep binomial filtering histogram equalization (CMBFHE)
@@ -35,7 +35,7 @@ Example:
 
 
 
-## [local] YuBajaj2004			
+### [local] YuBajaj2004			
 Local contrast enhancement.
 
 **[Reference]** _Z. Yu and C. Bajaj, "A fast and adaptive method for image contrast enhancement," ICIP, vol. 2, pp. 1001-1004, 2004._
@@ -55,7 +55,7 @@ Example:
 
 
 
-## [local] KimKimHwang2001			
+### [local] KimKimHwang2001			
 Local contrast enhancement.	
 
 **[nickname]** partially overlapped sub-block histogram equalization (POSHE)
@@ -74,7 +74,7 @@ Example:
 
 
 
-## [local] Stark2000			
+### [local] Stark2000			
 Local contrast enhancement.
 
 **[Reference]** _J. A. Stark, "Adaptive image contrast enhancement using generalizations of histogram equalization," TIP, vol. 9, no. 5, pp. 889-896, 2000._
@@ -93,7 +93,7 @@ Example:
 
 
 
-## [local] LocalHistogramEqualization1992
+### [local] LocalHistogramEqualization1992
 Local contrast enhancement.
 
 **[nickname]** Local histogram equalization (LHE) or adaptive histogram equalization (AHE)
@@ -111,7 +111,7 @@ Example:
 
 
 
-## [global] WadudKabirDewanChae2007
+### [global] WadudKabirDewanChae2007
 Global contrast enhancement.
 
 **[nickname]** dynamic histogram equalization (DHE)
@@ -131,7 +131,7 @@ Example:
 
 
 
-## [global] GlobalHistogramEqualization1992
+### [global] GlobalHistogramEqualization1992
 Global contrast enhancement.
 
 **[nickname]** global histogram equalization (GHE)
@@ -150,7 +150,7 @@ Example:
 
 
 
-## [global] MaryKim2008
+### [global] MaryKim2008
 Global contrast enhancement.
 
 **[nickname]** 
