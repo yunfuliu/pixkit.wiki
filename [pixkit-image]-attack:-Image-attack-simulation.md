@@ -1,4 +1,3 @@
-***
 ## addWhiteNoise
 Add white noise to each raw pixel.
  
