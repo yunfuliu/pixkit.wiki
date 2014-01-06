@@ -1,4 +1,4 @@
-## addWhiteNoise
+### addWhiteNoise
 Add white noise to each raw pixel.
  
 **C++:** bool addWhiteNoise(const cv::Mat &**src**,cv::Mat &**dst**,const double **maxMag**)
