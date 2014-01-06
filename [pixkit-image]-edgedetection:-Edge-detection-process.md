@@ -1,4 +1,3 @@
-***
 ## Sobel
 Detect edges with Sobel operator. 
  
@@ -8,5 +7,6 @@ Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
 
-Example:<br>
-`Sobel(src,dst);`
+Example:
+
+    Sobel(src,dst);
