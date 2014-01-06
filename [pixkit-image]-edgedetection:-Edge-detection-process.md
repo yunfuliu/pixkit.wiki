@@ -1,4 +1,4 @@
-## Sobel
+### Sobel
 Detect edges with Sobel operator. 
  
 **C++:** bool Sobel(const cv::Mat &**src**, cv::Mat &**dst**)
