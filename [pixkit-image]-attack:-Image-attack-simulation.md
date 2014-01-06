@@ -9,5 +9,6 @@ Parameters:
 * **dst** - The destination image.
 * **maxMag** - The largest magnitude (unit: pixel value) of the noise to each pixel.
 
-Example:<br>
-`addWhiteNoise(src,dst,30);`
+Example:
+
+    addWhiteNoise(src,dst,30);
