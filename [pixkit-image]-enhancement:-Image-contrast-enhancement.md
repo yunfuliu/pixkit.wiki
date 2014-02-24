@@ -1,3 +1,23 @@
+### [local] POHE2013
+High efficient local contrast enhancement method.
+
+**[nickname]** Parametric-oriented histogram equalization (POHE)
+
+**[Reference]** _Y. F. Liu, J. M. Guo, B. S. Lai, and J. D. Lee, "High efficient contrast enhancement using parametric approximation," in Proc. IEEE ICASSP, pp. 2444-2448, 26-31 May 2013._
+
+**C++:** bool POHE2013(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blockSize**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **blockSize** - Block size.
+
+Example:
+
+    POHE2013(src,dst,cv::Size(127,127);
+
+
+
 ### [local] LiuJinChenLiuLi2011
 Local contrast enhancement.
 
