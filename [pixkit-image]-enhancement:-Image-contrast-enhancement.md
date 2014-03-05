@@ -8,7 +8,7 @@ High efficient local contrast enhancement method.
 **C++:** bool POHE2013(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blockSize**)
 
 Parameters:
-* **src** - The source image.
+* **src** - The source image. Grayscale image only. 
 * **dst** - The destination image.
 * **blockSize** - Block size. Only odd size is available, and it should < the size of **src**. 
 
