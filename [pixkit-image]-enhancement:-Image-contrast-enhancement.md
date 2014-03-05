@@ -10,7 +10,7 @@ High efficient local contrast enhancement method.
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **blockSize** - Block size.
+* **blockSize** - Block size. Only odd size is available, and it should < the size of **src**. 
 
 Example:
 
