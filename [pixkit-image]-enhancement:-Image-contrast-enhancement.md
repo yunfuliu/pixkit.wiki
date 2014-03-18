@@ -5,17 +5,20 @@ High efficient local contrast enhancement method.
 
 **[Reference]** _Y. F. Liu, J. M. Guo, B. S. Lai, and J. D. Lee, "High efficient contrast enhancement using parametric approximation," in Proc. IEEE ICASSP, pp. 2444-2448, 26-31 May 2013._
 
-**C++:** bool POHE2013(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blockSize**)
+**C++:** bool POHE2013(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blockSize**,cv::Mat &**sum**=cv::Mat(),cv::Mat &**sqsum**=cv::Mat())
 
 Parameters:
 * **src** - The source image. Grayscale image only. 
 * **dst** - The destination image.
-* **blockSize** - Block size. Only odd size is available, and it should < the size of **src**. 
+* **blockSize** - Block size. Only odd size is available, and it should < the size of **src**.
+* **sum and sqsum** - If these two are empty, function will calculate integral images by itself; if not, this function will ignore the calculation. 
 
 Example:
 
-    POHE2013(src,dst,cv::Size(127,127);
-
+    POHE2013(src,dst,cv::Size(127,127));
+    // or
+    cv::integral(src,sum,sqsum,CV_64FC1);
+    POHE2013(src,dst,cv::Size(127,127),sum,sqsum);
 
 
 ### [local] LiuJinChenLiuLi2011
@@ -186,5 +189,4 @@ Parameters:
 * **r** - 直方圖分割遞回的次數,論文建議給予2.
 
 Example:
-
 
