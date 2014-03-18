@@ -150,7 +150,7 @@ Parameters:
 
 Example:
 
-    Pizer1987(src,dst,cv::Size (8,8));
+    Pizer1987(src,dst,cv::Size(8,8));
 
 
 ### [local]  Lal2014
@@ -172,7 +172,7 @@ Parameters:
 
 Example:
 
-    Lal2014(src,dst,cv::Size (8,8));
+    Lal2014(src,dst,cv::Size(8,8));
 
 ### [local]  Sundarami2011
 Local contrast enhancement.
@@ -192,7 +192,7 @@ Parameters:
 
 Example:
 
-    Sundarami2011(src,dst,cv::Size (17,17));
+    Sundarami2011(src,dst,cv::Size(17,17));
 
 
 ### [global] WadudKabirDewanChae2007
