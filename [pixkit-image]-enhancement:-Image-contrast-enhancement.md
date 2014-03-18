@@ -136,17 +136,38 @@ Example:
 ### [local]  Pizer1987
 Local contrast enhancement.
 
-**[nickname]** contrast limited adaptive histogram equalization (CLAHE)
+**[nickname]** Contrast limited adaptive histogram equalization (CLAHE)
 
 **[Reference]** _S. M. Pizer, E. P. Amburn, J. D. Austin, et al.: Adaptive Histogram Equalization and Its Variations. Computer Vision, Graphics, and Image Processing 39 (1987) 355­-368._
 
-**C++:** bool Pizer1987(const cv::Mat &src,cv::Mat &dst, cv::Size title, float L = 0.03);
+**C++:** bool Pizer1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03);
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
 * **title** - 影像被劃分為數個不重疊的區域.
 * **L** - 用來限制histogram的高度,rang0~1.
+
+Example:
+
+
+
+### [local]  Lal2014
+Local contrast enhancement.
+
+**[nickname]** Adaptive contrast enhancement based on modified sigmoid function (ACEBSF)
+
+**[Reference]** _S. Lal and M. Chand, The International Arab Journal of Information Technology, Vol. 11, No. 1, January 2014._
+
+**C++:** bool Lal2014(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5);
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **title** - 影像被劃分為數個不重疊的區域.
+* **L** - 用來限制histogram的高度,rang0~1.
+* **K1** - 用來控制對比,建議範圍10~25
+* **K2** - 用來描述灰階值正規化其對比是增加或減少,範圍0~1
 
 Example:
 
