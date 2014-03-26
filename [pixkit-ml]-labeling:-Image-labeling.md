@@ -1,13 +1,13 @@
 ### twoPass
-Add white noise to each raw pixel.
+Label connected-components with two passes.
  
-**C++:** bool addWhiteNoise(const cv::Mat &**src**,cv::Mat &**dst**,const double **maxMag**)
+**C++:** bool twoPass(const cv::Mat &**src**,cv::Mat &**dst**,const int **offset**)
 
 Parameters: 
-* **src** - The source image.
-* **dst** - The destination image.
-* **maxMag** - The largest magnitude (unit: pixel value) of the noise to each pixel.
+* **src** - The source image. The type should be CV_8UC1.
+* **dst** - The destination image with type CV_32SC1. In this output, the value of the labelled components start at **offset**; otherwise, 0 will be assigned.  
+* **offset** - The beginning value for the labelled components. For instance, the first component will be **offset**, and the next one should be **offset**+1.
 
 Example:
 
-    addWhiteNoise(src,dst,30);
+    twoPass(src,dst,100);
