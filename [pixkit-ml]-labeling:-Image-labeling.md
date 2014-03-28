@@ -1,7 +1,7 @@
 ### twoPass
 Label connected-components with two passes.
  
-**C++:** bool twoPass(const cv::Mat &**src**,cv::Mat &**dst**,const int **offset**)
+**C++:** bool labeling::**twoPass**(const cv::Mat &**src**,cv::Mat &**dst**,const int **offset**)
 
 Parameters: 
 * **src** - The source image. The type should be CV_8UC1.
