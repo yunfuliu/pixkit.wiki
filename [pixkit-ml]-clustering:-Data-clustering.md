@@ -1,7 +1,7 @@
 ### fuzzyCMeans
 Cluster the input data of any dimension to several sets by using fuzzy concept.
  
-**C++:** bool fuzzyCMeans(const std::vector<<std::vector<double>> &**src**, std::vector<<std::vector<double>> &**dst**, const int **seedNum**, const int **K**, const double **m**, const int **iterNum**, std::vector<<std::vector<double>> &**initialPosi** = std::vector<<std::vector<double>>(), pixkit::clustering::FUZZYCM_TYPE **type** = FUZZYCM_RANDPOS);
+**C++:** bool clustering::**fuzzyCMeans**(const std::vector<<std::vector<double>> &**src**, std::vector<<std::vector<double>> &**dst**, const int **seedNum**, const int **K**, const double **m**, const int **iterNum**, std::vector<<std::vector<double>> &**initialPosi** = std::vector<<std::vector<double>>(), pixkit::clustering::FUZZYCM_TYPE **type** = FUZZYCM_RANDPOS);
 
 Parameters: 
 * **src** - Input data.
@@ -26,7 +26,7 @@ Example:
 ### KMeans
 Cluster the input data of any dimension to several sets.
  
-**C++:** KMeans(std::vector<<std::vector<double>> &src, std::vector<<std::vector<double>> &dst,
+**C++:** bool clustering::**KMeans**(std::vector<<std::vector<double>> &src, std::vector<<std::vector<double>> &dst,
 int K, int iter, pixkit::clustering::KM_TYPE type = KM_RANDPOS);
 
 Parameters: 
