@@ -42,7 +42,7 @@ Example:
 
 ### [dotdiffusion] LippensPhilips2007
 Halftone image with the following green noise dot diffusion technique:<br>
-**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE/IS&T - The International Society for Optical Engineering, vol. 6497, no. 64970V, 2007._
+**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE/IS&T - The International Society for Optical Engineering, vol. 6497, no. 64970V, 2007._<br>
 **[Additional setting]** hysteresis=0. is proposed by paper which is set in function 
 
 **C++:** bool LippensPhilips2007(const cv::Mat &**src**, cv::Mat &**dst**)
@@ -86,7 +86,7 @@ Example:
 
 ### [ordereddithering] KackerAllebach1998
 Halftone image with the following ordered dithering technique:<br>
-**[Reference]** _D. Kacker and J. P. Allebach, "Aperiodic micro screen design using DBS and training," in Proc. SPIE - The International Society for Optical Engineering, vol. 3300, pp. 386-397, 1998._
+**[Reference]** _D. Kacker and J. P. Allebach, "Aperiodic micro screen design using DBS and training," in Proc. SPIE - The International Society for Optical Engineering, vol. 3300, pp. 386-397, 1998._<br>
 **[Additional setting]** four dither arrays of size 32x32 are adopted in this function
 
 **C++:** bool KackerAllebach1998(const cv::Mat &**src**, cv::Mat &**dst**)
