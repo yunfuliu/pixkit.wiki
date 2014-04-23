@@ -1,9 +1,11 @@
 ### [local]  Lal2014
 Local contrast enhancement.
 
-**[nickname]** Adaptive contrast enhancement based on modified sigmoid function (ACEBSF)
+**[Abbr]** Adaptive contrast enhancement based on modified sigmoid function (ACEBSF)
 
 **[Reference]** _S. Lal and M. Chand, "Efficient Algorithm for contrast enhancement of natural images," The International Arab Journal of Information Technology, vol. 11, no. 1, January 2014._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
 **C++:** bool Lal2014(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
 
@@ -23,9 +25,11 @@ Example:
 ### [local] POHE2013
 High efficient local contrast enhancement method.
 
-**[nickname]** Parametric-oriented histogram equalization (POHE)
+**[Abbr]** Parametric-oriented histogram equalization (POHE)
 
 **[Reference]** _Y. F. Liu, J. M. Guo, B. S. Lai, and J. D. Lee, "High efficient contrast enhancement using parametric approximation," in Proc. IEEE ICASSP, pp. 2444-2448, 26-31 May 2013._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
 **C++:** bool POHE2013(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blockSize**,cv::Mat &**sum**=cv::Mat(),cv::Mat &**sqsum**=cv::Mat())
 
@@ -46,9 +50,11 @@ Example:
 ### [local] LiuJinChenLiuLi2011
 Local contrast enhancement.
 
-**[nickname]** non-overlapped sub-blocks and local histogram projection based contrast enhancement (NOSHP)
+**[Abbr]** non-overlapped sub-blocks and local histogram projection based contrast enhancement (NOSHP)
 
 **[Reference]** _B. Liu, W. Jin, Y. Chen, C. Liu, and L. Li, "Contrast enhancement using non-overlapped sub-blocks and local histogram projection," TCE, vol. 57, no. 2, 2011._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
 **C++:** bool LiuJinChenLiuLi2011(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **N**)
 
@@ -57,15 +63,15 @@ Parameters:
 * **dst** - The destination image.
 * **N** - Number of blocks (Due to this value will be divided by image size, so it can be regarded as 'block size').
 
-Example:
-
 
 ### [local]  Sundarami2011
 Local contrast enhancement.
 
-**[nickname]** Histogram modified contrast limited adaptive histogram equalization (HMCLAHE)
+**[Abbr]** Histogram modified contrast limited adaptive histogram equalization (HMCLAHE)
 
 **[Reference]** _M. Sundaram, K. Ramar, N.Arumugam and G. Prabin, "Histogram based contrasr enhancement for mammogram images," International Conference on Signal Processing, Communication, Computing and Networking Technologies, 2011._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
 **C++:** bool Sundarami2011(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **N**, float **L** = 0.03, float **phi** = 0.5)
 
@@ -84,9 +90,9 @@ Example:
 ### [global] MaryKim2008
 Global contrast enhancement.
 
-**[nickname]** 
-
 **[Reference]** _Mary Kim and Min Gyo Chung, "Recursively Separated and Weighted Histogram Equalization for Brightness Preservation and Contrast Enhancement," 2008._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
 **C++:** bool MaryKim2008(const cv::Mat &**src**, cv::Mat &**dst**,int **MorD** , int **r**=2)
 
@@ -96,16 +102,15 @@ Parameters:
 * **MorD** - 1:直方圖用平均值去切割 2:直方圖用中位數去切割.
 * **r** - 直方圖分割遞回的次數,論文建議給予2.
 
-Example:
-
-
 
 ### [global] WadudKabirDewanChae2007
 Global contrast enhancement.
 
-**[nickname]** dynamic histogram equalization (DHE)
+**[Abbr]** dynamic histogram equalization (DHE)
 
 **[Reference]** _M. Abdullah-Al-Wadud, Md. Hasanul Kabir, M. Ali Akber Dewan, and O. Chae, "A dynamic histogram equalization for image contrast enhancement," Intl. Conf. Consumer Electronics, pp. 1-2, 2007._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
 **C++:** bool WadudKabirDewanChae2007(const cv::Mat &**src**, cv::Mat &**dst**, const int **x**)
 
@@ -122,9 +127,11 @@ Example:
 ### [local] LambertiMontrucchioSanna2006			
 Local contrast enhancement, KimKimHwang2001 POSHE's improvement.
 		
-**[nickname]** cascaded multistep binomial filtering histogram equalization (CMBFHE)
+**[Abbr]** cascaded multistep binomial filtering histogram equalization (CMBFHE)
 
 **[Reference]** _F. Lamberti, B. Montrucchio, and A. Sanna, "CMBFHE: a novel contrast enhancement technique based on cascaded multistep binomial filtering histogram equalization," TCE, vol. 52, no. 3, 2006._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 	
 **C++:** bool LambertiMontrucchioSanna2006(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **B**,const cv::Size **S**)
 
@@ -134,14 +141,13 @@ Parameters:
 * **B** - Number of blocks.
 * **S** - Number of regions divided by the step size. S should >2xB. .This should be the "Bx2" or "Bx4" or "Bx8" etc multiple of 2. "S" should be B's power (i.e., 2,4,8,16,32,64,128...). Bigger S, better image quality, and slower.
 
-Example:
-
-
 
 ### [local] YuBajaj2004			
 Local contrast enhancement.
 
 **[Reference]** _Z. Yu and C. Bajaj, "A fast and adaptive method for image contrast enhancement," ICIP, vol. 2, pp. 1001-1004, 2004._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
 **C++:** bool YuBajaj2004(const cv::Mat &**src**,cv::Mat &**dst**,const int **blockheight**,const int **blockwidth**,const float **C**=0.85f,bool **anisotropicMode**=false,const float **R**=0.09f)
 
@@ -154,16 +160,15 @@ Parameters:
 * **anisotropicMode** - false-isotropic mode; true-anisotropic mode (iso needs C; ani needs R, respectively)
 * **R** - within [0.01,0.1] - this is only for anisotropic mode
 
-Example: 
-
-
 
 ### [local] KimKimHwang2001			
 Local contrast enhancement.	
 
-**[nickname]** partially overlapped sub-block histogram equalization (POSHE)
+**[Abbr]** partially overlapped sub-block histogram equalization (POSHE)
 
 **[Reference]** _J. Y. Kim, L. S. Kim, and S. H. Hwang, "An advanced contrast enhancement using partially overlapped sub-block histogram equalization," TCSVT, vol. 11, no. 4, pp. 475-484, 2001._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 		
 **C++:** bool KimKimHwang2001(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **B**,const cv::Size **S**)
 
@@ -173,14 +178,13 @@ Parameters:
 * **B** - Number of blocks.
 * **S** - Number of regions divided by the step size. S should >2xB. .This should be the "Bx2" or "Bx4" or "Bx8" etc multiple of 2. "S" should be B's power (i.e., 2,4,8,16,32,64,128...). Bigger S, better image quality, and slower.
 
-Example:
-
-
 
 ### [local] Stark2000			
 Local contrast enhancement.
 
 **[Reference]** _J. A. Stark, "Adaptive image contrast enhancement using generalizations of histogram equalization," TIP, vol. 9, no. 5, pp. 889-896, 2000._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 	
 **C++:** bool Stark2000(const cv::Mat &**src**,cv::Mat &**dst**,const int **blockheight**,const int **blockwidth**,const float **alpha**=0.5f,const float **beta**=0.5f)
 
@@ -192,15 +196,15 @@ Parameters:
 * **alpha** - 0~1. 0: histogram equalization; 1: local-mean subtraction effect.
 * **beta** - 0~1.
 
-Example:
-
 
 ### [global] GlobalHistogramEqualization1992
 Global contrast enhancement.
 
-**[nickname]** global histogram equalization (GHE)
+**[Abbr]** global histogram equalization (GHE)
 
 **[Reference]** _R. C. Gonzalez and R. E. Woods, Digital Image Processing, 2nd ed., Reading, MA: Addison-Wesley, 1992._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
 **C++:** bool GlobalHistogramEqualization1992(const cv::Mat &**src**,cv::Mat &**dst**)
 
@@ -213,13 +217,14 @@ Example:
     GlobalHistogramEqualization1992(src,dst);
 
 
-
 ### [local] LocalHistogramEqualization1992
 Local contrast enhancement.
 
-**[nickname]** Local histogram equalization (LHE) or adaptive histogram equalization (AHE)
+**[Abbr]** Local histogram equalization (LHE) or adaptive histogram equalization (AHE)
 
 **[Reference]** _R. C. Gonzalez and R. E. Woods, Digital Image Processing, 2nd ed., Reading, MA: Addison-Wesley, 1992._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
 **C++:** bool LocalHistogramEqualization1992(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blocksize**)
 
@@ -228,15 +233,15 @@ Parameters:
 * **dst** - The destination image.
 * **blocksize** - Block size.
 
-Example:
-
 
 ### [local]  Pizer1987
 Local contrast enhancement.
 
-**[nickname]** Contrast limited adaptive histogram equalization (CLAHE)
+**[Abbr]** Contrast limited adaptive histogram equalization (CLAHE)
 
 **[Reference]** _S. M. Pizer, E. P. Amburn, J. D. Austin, et al.: Adaptive Histogram Equalization and Its Variations. Computer Vision, Graphics, and Image Processing 39 (1987) 355­-368._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
 **C++:** bool Pizer1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03)
 
