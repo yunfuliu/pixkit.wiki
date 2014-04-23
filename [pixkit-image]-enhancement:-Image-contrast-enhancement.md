@@ -1,3 +1,25 @@
+### [local]  Lal2014
+Local contrast enhancement.
+
+**[nickname]** Adaptive contrast enhancement based on modified sigmoid function (ACEBSF)
+
+**[Reference]** _S. Lal and M. Chand, "Efficient Algorithm for contrast enhancement of natural images," The International Arab Journal of Information Technology, vol. 11, no. 1, January 2014._
+
+**C++:** bool Lal2014(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **title** - 影像被劃分為數個不重疊的區域.
+* **L** - 用來限制histogram的高度,rang0~1.
+* **K1** - 用來控制對比,建議範圍10~25
+* **K2** - 用來描述灰階值正規化其對比是增加或減少,範圍0~1
+
+Example:
+
+    Lal2014(src,dst,cv::Size(8,8));
+
+
 ### [local] POHE2013
 High efficient local contrast enhancement method.
 
@@ -38,6 +60,63 @@ Parameters:
 Example:
 
 
+### [local]  Sundarami2011
+Local contrast enhancement.
+
+**[nickname]** Histogram modified contrast limited adaptive histogram equalization (HMCLAHE)
+
+**[Reference]** _M. Sundaram, K. Ramar, N.Arumugam and G. Prabin, "Histogram based contrasr enhancement for mammogram images," International Conference on Signal Processing, Communication, Computing and Networking Technologies, 2011._
+
+**C++:** bool Sundarami2011(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **N**, float **L** = 0.03, float **phi** = 0.5)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **title** - 影像被劃分為數個不重疊的區域.
+* **L** - 用來限制histogram的高度,rang0~1.
+* **phi** - 用來調整值方圖,範圍0~1
+
+Example:
+
+    Sundarami2011(src,dst,cv::Size(17,17));
+
+
+### [global] MaryKim2008
+Global contrast enhancement.
+
+**[nickname]** 
+
+**[Reference]** _Mary Kim and Min Gyo Chung, "Recursively Separated and Weighted Histogram Equalization for Brightness Preservation and Contrast Enhancement," 2008._
+
+**C++:** bool MaryKim2008(const cv::Mat &**src**, cv::Mat &**dst**,int **MorD** , int **r**=2)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **MorD** - 1:直方圖用平均值去切割 2:直方圖用中位數去切割.
+* **r** - 直方圖分割遞回的次數,論文建議給予2.
+
+Example:
+
+
+### [global] WadudKabirDewanChae2007
+Global contrast enhancement.
+
+**[nickname]** dynamic histogram equalization (DHE)
+
+**[Reference]** _M. Abdullah-Al-Wadud, Md. Hasanul Kabir, M. Ali Akber Dewan, and O. Chae, "A dynamic histogram equalization for image contrast enhancement," Intl. Conf. Consumer Electronics, pp. 1-2, 2007._
+
+**C++:** bool WadudKabirDewanChae2007(const cv::Mat &**src**, cv::Mat &**dst**, const int **x**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **x** - It is a power-term, and it is suggested within [0 ~ 5].
+
+Example:
+
+    WadudKabirDewanChae2007(src,dst,1);
+
 
 ### [local] LambertiMontrucchioSanna2006			
 Local contrast enhancement, KimKimHwang2001 POSHE's improvement.
@@ -55,7 +134,6 @@ Parameters:
 * **S** - Number of regions divided by the step size. S should >2xB. .This should be the "Bx2" or "Bx4" or "Bx8" etc multiple of 2. "S" should be B's power (i.e., 2,4,8,16,32,64,128...). Bigger S, better image quality, and slower.
 
 Example:
-
 
 
 ### [local] YuBajaj2004			
@@ -77,7 +155,6 @@ Parameters:
 Example: 
 
 
-
 ### [local] KimKimHwang2001			
 Local contrast enhancement.	
 
@@ -94,7 +171,6 @@ Parameters:
 * **S** - Number of regions divided by the step size. S should >2xB. .This should be the "Bx2" or "Bx4" or "Bx8" etc multiple of 2. "S" should be B's power (i.e., 2,4,8,16,32,64,128...). Bigger S, better image quality, and slower.
 
 Example:
-
 
 
 ### [local] Stark2000			
@@ -114,6 +190,23 @@ Parameters:
 
 Example:
 
+
+### [global] GlobalHistogramEqualization1992
+Global contrast enhancement.
+
+**[nickname]** global histogram equalization (GHE)
+
+**[Reference]** _R. C. Gonzalez and R. E. Woods, Digital Image Processing, 2nd ed., Reading, MA: Addison-Wesley, 1992._
+
+**C++:** bool GlobalHistogramEqualization1992(const cv::Mat &**src**,cv::Mat &**dst**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+
+Example:
+
+    GlobalHistogramEqualization1992(src,dst);
 
 
 ### [local] LocalHistogramEqualization1992
@@ -151,103 +244,3 @@ Parameters:
 Example:
 
     Pizer1987(src,dst,cv::Size(8,8));
-
-
-### [local]  Lal2014
-Local contrast enhancement.
-
-**[nickname]** Adaptive contrast enhancement based on modified sigmoid function (ACEBSF)
-
-**[Reference]** _S. Lal and M. Chand, "Efficient Algorithm for contrast enhancement of natural images," The International Arab Journal of Information Technology, vol. 11, no. 1, January 2014._
-
-**C++:** bool Lal2014(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **title** - 影像被劃分為數個不重疊的區域.
-* **L** - 用來限制histogram的高度,rang0~1.
-* **K1** - 用來控制對比,建議範圍10~25
-* **K2** - 用來描述灰階值正規化其對比是增加或減少,範圍0~1
-
-Example:
-
-    Lal2014(src,dst,cv::Size(8,8));
-
-### [local]  Sundarami2011
-Local contrast enhancement.
-
-**[nickname]** Histogram modified contrast limited adaptive histogram equalization (HMCLAHE)
-
-**[Reference]** _M. Sundaram, K. Ramar, N.Arumugam and G. Prabin, "Histogram based contrasr enhancement for mammogram images," International Conference on Signal Processing, Communication, Computing and Networking Technologies, 2011._
-
-**C++:** bool Sundarami2011(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **N**, float **L** = 0.03, float **phi** = 0.5)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **title** - 影像被劃分為數個不重疊的區域.
-* **L** - 用來限制histogram的高度,rang0~1.
-* **phi** - 用來調整值方圖,範圍0~1
-
-Example:
-
-    Sundarami2011(src,dst,cv::Size(17,17));
-
-
-### [global] WadudKabirDewanChae2007
-Global contrast enhancement.
-
-**[nickname]** dynamic histogram equalization (DHE)
-
-**[Reference]** _M. Abdullah-Al-Wadud, Md. Hasanul Kabir, M. Ali Akber Dewan, and O. Chae, "A dynamic histogram equalization for image contrast enhancement," Intl. Conf. Consumer Electronics, pp. 1-2, 2007._
-
-**C++:** bool WadudKabirDewanChae2007(const cv::Mat &**src**, cv::Mat &**dst**, const int **x**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **x** - It is a power-term, and it is suggested within [0 ~ 5].
-
-Example:
-
-    WadudKabirDewanChae2007(src,dst,1);
-
-
-
-### [global] GlobalHistogramEqualization1992
-Global contrast enhancement.
-
-**[nickname]** global histogram equalization (GHE)
-
-**[Reference]** _R. C. Gonzalez and R. E. Woods, Digital Image Processing, 2nd ed., Reading, MA: Addison-Wesley, 1992._
-
-**C++:** bool GlobalHistogramEqualization1992(const cv::Mat &**src**,cv::Mat &**dst**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-
-Example:
-
-    GlobalHistogramEqualization1992(src,dst);
-
-
-
-### [global] MaryKim2008
-Global contrast enhancement.
-
-**[nickname]** 
-
-**[Reference]** _Mary Kim and Min Gyo Chung, "Recursively Separated and Weighted Histogram Equalization for Brightness Preservation and Contrast Enhancement," 2008._
-
-**C++:** bool MaryKim2008(const cv::Mat &**src**, cv::Mat &**dst**,int **MorD** , int **r**=2)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **MorD** - 1:直方圖用平均值去切割 2:直方圖用中位數去切割.
-* **r** - 直方圖分割遞回的次數,論文建議給予2.
-
-Example:
-
