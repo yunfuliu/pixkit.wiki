@@ -10,9 +10,9 @@ Local contrast enhancement.
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **title** - 影像被劃分為數個不重疊的區域.
-* **L** - 用來限制histogram的高度,rang0~1.
-* **K1** - 用來控制對比,建議範圍10~25
+* **title** - The source image divide into several non-overlapping blocks.
+* **L** - Use to district the range of histogram. The range between 0 and 1.
+* **K1** - Use to control the contrast. Recommend setting the range between 10 and 25.
 * **K2** - 用來描述灰階值正規化其對比是增加或減少,範圍0~1
 
 Example:
@@ -72,9 +72,9 @@ Local contrast enhancement.
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **title** - 影像被劃分為數個不重疊的區域.
-* **L** - 用來限制histogram的高度,rang0~1.
-* **phi** - 用來調整值方圖,範圍0~1
+* **title** - The source image divide into several non-overlapping blocks.
+* **L** - Use to district the range of histogram. The range between 0 and 1.
+* **phi** - Use to adjust the histogram. The range between 0 and 1.
 
 Example:
 
@@ -97,6 +97,7 @@ Parameters:
 * **r** - 直方圖分割遞回的次數,論文建議給予2.
 
 Example:
+
 
 
 ### [global] WadudKabirDewanChae2007
@@ -136,6 +137,7 @@ Parameters:
 Example:
 
 
+
 ### [local] YuBajaj2004			
 Local contrast enhancement.
 
@@ -155,6 +157,7 @@ Parameters:
 Example: 
 
 
+
 ### [local] KimKimHwang2001			
 Local contrast enhancement.	
 
@@ -171,6 +174,7 @@ Parameters:
 * **S** - Number of regions divided by the step size. S should >2xB. .This should be the "Bx2" or "Bx4" or "Bx8" etc multiple of 2. "S" should be B's power (i.e., 2,4,8,16,32,64,128...). Bigger S, better image quality, and slower.
 
 Example:
+
 
 
 ### [local] Stark2000			
@@ -209,6 +213,7 @@ Example:
     GlobalHistogramEqualization1992(src,dst);
 
 
+
 ### [local] LocalHistogramEqualization1992
 Local contrast enhancement.
 
@@ -238,9 +243,10 @@ Local contrast enhancement.
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **title** - 影像被劃分為數個不重疊的區域.
-* **L** - 用來限制histogram的高度,rang0~1.
+* **title** - The source image divide into several non-overlapping blocks.
+* **L** - Use to district the range of histogram. The range between 0 and 1.
 
 Example:
 
     Pizer1987(src,dst,cv::Size(8,8));
+
