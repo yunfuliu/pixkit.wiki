@@ -37,7 +37,7 @@ Parameters:
 * **src** - The source image. Grayscale image only. 
 * **dst** - The destination image.
 * **blockSize** - Block size. Only odd size is available, and it should < the size of **src**.
-* **sum and sqsum** - If these two are empty, function will calculate integral images by itself; if not, this function will ignore the calculation. 
+* **sum and sqsum** - If these two are empty, function will calculate integral images by itself; if not, this function will ignore the calculation and pass to enhancement directly. 
 
 Example:
 
