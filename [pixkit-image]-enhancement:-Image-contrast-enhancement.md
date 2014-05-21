@@ -12,7 +12,7 @@ Local contrast enhancement.
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **title** - The source image divide into several non-overlapping blocks.
+* **title** - Divided number of non-overlapped blocks from the source image.
 * **L** - Use to district the range of histogram. The range between 0 and 1.
 * **K1** - Use to control the contrast. Recommend setting the range between 10 and 25.
 * **K2** - 用來描述灰階值正規化其對比是增加或減少,範圍0~1
