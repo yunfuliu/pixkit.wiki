@@ -234,8 +234,8 @@ Parameters:
 * **blocksize** - Block size.
 
 
-### [local]  CLAHEnon1987
-Local contrast enhancement.
+### [local]  CLAHE1987
+Regional contrast enhancement method.
 
 **[Abbr]** Contrast limited adaptive histogram equalization (CLAHE)
 
@@ -243,36 +243,37 @@ Local contrast enhancement.
 
 **[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
-**C++:** bool CLAHEnon1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size nBlock, float L = 0.03);
+**C++:** bool CLAHE1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **blockSize**, float **L** = 0.03);
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **nBlock** - The source image divide into several non-overlapping blocks.
-* **L** - Use to district the range of histogram. The range between 0 and 1.
+* **blockSize** - Block's size. Should be an odd value.
+* **L** - Clip limit. L=[0,1].
+
+Example:
+
+    CLAHE1987(src,dst,cv::Size(65,65));
+
+
+### [local]  CLAHEnon1987
+Non-overlapped version of the CLAHE (involves interpolation).
+
+**[Abbr]** Contrast limited adaptive histogram equalization (CLAHE)
+
+**[Reference]** _S. M. Pizer, E. P. Amburn, J. D. Austin, et al.: Adaptive Histogram Equalization and Its Variations. Computer Vision, Graphics, and Image Processing 39 (1987) 355­-368._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
+
+**C++:** bool CLAHEnon1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **nBlock**, float **L** = 0.03);
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **nBlock** - Number of blocks.
+* **L** - Clip limit. L=[0,1].
 
 Example:
 
     CLAHEnon1987(src,dst,cv::Size(8,8));
 
-
-### [local]  CLAHE1987
-Local contrast enhancement.
-
-**[Abbr]** Contrast limited adaptive histogram equalization (CLAHE)
-
-**[Reference]** _S. M. Pizer, E. P. Amburn, J. D. Austin, et al.: Adaptive Histogram Equalization and Its Variations. Computer Vision, Graphics, and Image Processing 39 (1987) 355­-368._
-
-**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
-
-**C++:** bool CLAHE1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size blockSize, float L = 0.03);
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **blockSize** - Block's height and width.
-* **L** - Use to district the range of histogram. The range between 0 and 1.
-
-Example:
-
-    CLAHE1987(src,dst,cv::Size(65,65));
