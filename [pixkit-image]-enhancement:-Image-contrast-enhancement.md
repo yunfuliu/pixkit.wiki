@@ -234,7 +234,7 @@ Parameters:
 * **blocksize** - Block size.
 
 
-### [local]  Pizer1987
+### [local]  CLAHEnon1987
 Local contrast enhancement.
 
 **[Abbr]** Contrast limited adaptive histogram equalization (CLAHE)
@@ -243,7 +243,7 @@ Local contrast enhancement.
 
 **[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
-**C++:** bool CLAHEnon1987(const cv::Mat &src,cv::Mat &dst, cv::Size nBlock, float L = 0.03);
+**C++:** bool CLAHEnon1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size nBlock, float L = 0.03);
 
 Parameters:
 * **src** - The source image.
@@ -256,7 +256,7 @@ Example:
     CLAHEnon1987(src,dst,cv::Size(8,8));
 
 
-### [local]  Pizer1987
+### [local]  CLAHE1987
 Local contrast enhancement.
 
 **[Abbr]** Contrast limited adaptive histogram equalization (CLAHE)
@@ -265,7 +265,7 @@ Local contrast enhancement.
 
 **[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
-**C++:** bool CLAHE1987(const cv::Mat &src,cv::Mat &dst, cv::Size blockSize, float L = 0.03);
+**C++:** bool CLAHE1987(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size blockSize, float L = 0.03);
 
 Parameters:
 * **src** - The source image.
