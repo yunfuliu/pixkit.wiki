@@ -7,7 +7,7 @@ Local adaptive thresholding.
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** bool thresholding::**LAT2011**(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
+**C++:** bool thresholding::**LAT2011**(const cv::Mat &**src**,cv::Mat &**dst**, int **windowSize**, int **k**)
 
 Parameters:
 * **src** - The source image.
