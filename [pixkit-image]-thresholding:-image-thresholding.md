@@ -7,7 +7,7 @@ Local contrast enhancement.
 
 **[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
-**C++:** bool thresholding::LAT2011(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
+**C++:** bool thresholding::**LAT2011**(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
 
 Parameters:
 * **src** - The source image.
