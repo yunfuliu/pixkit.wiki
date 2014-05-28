@@ -1,11 +1,11 @@
 ### [local]  Lal2014
-Local contrast enhancement.
+Local adaptive thresholding.
 
-**[Abbr]** Adaptive contrast enhancement based on modified sigmoid function (ACEBSF)
+**[Abbr]** Local Adaptive Thresholding (LAT)
 
-**[Reference]** _S. Lal and M. Chand, "Efficient Algorithm for contrast enhancement of natural images," The International Arab Journal of Information Technology, vol. 11, no. 1, January 2014._
+**[Reference]** _T.Romen Singh, Sudipta Roy, O.Imocha Singh, Tejmani Sinam and Kh.Manglem Singh, "A New Local Adaptive Thresholding Technique in Binarization," IJCSI International Journal of Computer Science Issues, Vol. 8, Issue 6, No 2, November 2011_
 
-**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
+**[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
 **C++:** bool thresholding::**LAT2011**(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
 
