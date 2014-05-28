@@ -12,11 +12,10 @@ Local adaptive thresholding.
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **title** - Divided number of non-overlapped blocks from the source image.
-* **L** - Use to district the range of histogram. The range between 0 and 1.
-* **K1** - Use to control the contrast. Recommend setting the range between 10 and 25.
-* **K2** - 用來描述灰階值正規化其對比是增加或減少,範圍0~1
+* **windowSize** - Local window of size.
+* **K** - K is a bias which can control the level of adaptation varying threshold value. For different values of k, the adaptation level of threshold value can be adjusted.Its range is [0,1] only.
+
 
 Example:
 
-    Lal2014(src,dst,cv::Size(8,8));
+    LAT2011(src,dst,9,0.0001);
