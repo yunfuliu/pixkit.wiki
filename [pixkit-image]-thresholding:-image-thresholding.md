@@ -1,4 +1,4 @@
-### [local]  Lal2014
+### [local]  LAT2011
 Local adaptive thresholding.
 
 **[Abbr]** Local Adaptive Thresholding (LAT)
