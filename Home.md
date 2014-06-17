@@ -16,20 +16,17 @@ A brief introduction of your function.
 
 **[Developer]** Your name (your email)
 
-_An example is provided below_
+_A practical example is provided below_
+ 
+**C++:** bool **medianfilter**(const cv::Mat &**src**,cv::Mat &**dst**,cv::Size **blocksize**)
 
-**C++:** Example: bool **Lal2014**(const cv::Mat &**src**,cv::Mat &**dst**, cv::Size **title**, float **L** = 0.03,float **K1** = 10,float **K2** =0.5)
-
-Parameters:
+Parameters: 
 * **src** - The source image.
 * **dst** - The destination image.
-* **title** - Divided number of non-overlapped blocks from the source image.
-* **L** - Use to district the range of histogram. The range between 0 and 1.
-* **K1** - Use to control the contrast. Recommend setting the range between 10 and 25.
-* **K2** - 用來描述灰階值正規化其對比是增加或減少,範圍0~1
+* **blocksize** - Size of the considered neighborhood. Size should be odd value (unit: number of pixels).
 
 Example:
 
-    Lal2014(src,dst,cv::Size(8,8));
+    medianfilter(src,dst,cv::Size(3,3));
 
 
