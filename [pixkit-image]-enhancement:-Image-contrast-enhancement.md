@@ -47,6 +47,28 @@ Example:
     POHE2013(src,dst,cv::Size(127,127),sum,sqsum);
 
 
+### [local]  Kimori2013
+Local contrast enhancement.
+
+**[Abbr]** 
+
+**[Reference]** _Y. Kimori, “Morphological image processing for quantitative shape analysis of biomedical structures: Effective contrast enhancement,” Journal of Synchrotron Radiation, vol. 20, no. 6, pp. 848-853, 2013._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
+
+**C++:** bool  Kimori2013(cv::Mat &**src**,cv::Mat &**dst**,cv::Size **B**, int **N** = 8)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **B** - 結構元素的大小
+* **N** - 影像旋轉N個方向來處理
+
+Example:
+
+    Kimori2013(src,dst,cv::Size(33,33));
+
+
 ### [global] CelikTjahjadi2012
 Global contrast enhancement.
 
