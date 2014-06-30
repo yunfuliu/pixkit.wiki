@@ -124,6 +124,27 @@ Example:
     WadudKabirDewanChae2007(src,dst,1);
 
 
+### [global] CelikTjahjadi2012
+Global contrast enhancement.
+
+**[Abbr]** 
+
+**[Reference]** _T. Celik and T. Tjahjadi, “Automatic image equalization and contrast enhancement using Gaussian mixture modeling,” IEEE Trans. Image Process., vol. 21, no. 1, pp. 145-156, Jan. 2012._
+
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
+
+**C++:** bool CelikTjahjadi2012(cv::Mat &src,cv::Mat &dst,int N)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **N** - 給予最初值的高斯模型數量.
+
+Example:
+
+    CelikTjahjadi2012(src,dst,4);
+
+
 ### [local] LambertiMontrucchioSanna2006			
 Local contrast enhancement, KimKimHwang2001 POSHE's improvement.
 		
@@ -276,4 +297,3 @@ Parameters:
 Example:
 
     CLAHEnon1987(src,dst,cv::Size(8,8));
-
