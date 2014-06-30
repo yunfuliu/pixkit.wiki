@@ -133,7 +133,7 @@ Global contrast enhancement.
 
 **[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
-**C++:** bool CelikTjahjadi2012(cv::Mat &src,cv::Mat &dst,int N)
+**C++:** bool CelikTjahjadi2012(cv::Mat &**src**,cv::Mat &**dst**,int **N**)
 
 Parameters:
 * **src** - The source image.
