@@ -1,5 +1,7 @@
 ### twoPass
 Label connected-components with two passes.
+
+**[Developer]** b9707137@gmail.com
  
 **C++:** bool labeling::**twoPass**(const cv::Mat &**src**,cv::Mat &**dst**,const int **offset**)
 
