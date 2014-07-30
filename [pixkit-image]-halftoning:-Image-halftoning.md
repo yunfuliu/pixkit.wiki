@@ -97,3 +97,23 @@ Parameters:
 Example:
 
     KackerAllebach1998(src,dst);
+
+
+### [directbinarysearch] LiebermanAllebach1997
+This is a way of generating DBS halftone image with high efficiency comparing with convention method. 
+
+**[Reference]** _D. J. Lieberman and J. P. Allebach, "Efficient Model Based Halftoning Using Direct Binary Search," IEEE International Conference on Image Processing, vol. 1, pp. 775-778, Oct. 1997._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
+ 
+**C++:** bool directbinarysearch::**LiebermanAllebach1997**(const cv::Mat &**src**,cv::Mat &**dst**,cv::Size **blocksize**)
+
+Parameters: 
+* **src** - The source image.
+* **dst** - The destination image.
+* **blocksize** - Size of the considered neighborhood. Size should be odd value (unit: number of pixels).
+
+Example:
+
+    LiebermanAllebach1997(src,dst);
+
