@@ -106,12 +106,13 @@ This is a way of generating DBS halftone image with high efficiency comparing wi
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
-**C++:** bool directbinarysearch::**LiebermanAllebach1997**(const cv::Mat &**src**,cv::Mat &**dst**,cv::Size **blocksize**)
+**C++:** bool directbinarysearch::**LiebermanAllebach1997**(const cv::Mat &**src1b**, cv::Mat &**dst1b**,double ***coeData**=NULL,int **FilterSize**=7);
 
 Parameters: 
-* **src** - The source image.
-* **dst** - The destination image.
-* **blocksize** - Size of the considered neighborhood. Size should be odd value (unit: number of pixels).
+* **src1b** - The source image, and it should be CV_8UC1.
+* **dst1b** - The destination image, and it will be CV_8UC1.
+* **coeData** - If a customized filter is needed, user could input this and define its size with the following parameter. 
+* **FilterSize** - Customized filter size.
 
 Example:
 
