@@ -106,7 +106,7 @@ This is a way of generating DBS halftone image with high efficiency comparing wi
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
-**C++:** bool directbinarysearch::**LiebermanAllebach1997**(const cv::Mat &**src1b**, cv::Mat &**dst1b**,double ***coeData**=NULL,int **FilterSize**=7);
+**C++:** bool directbinarysearch::**LiebermanAllebach1997**(const cv::Mat &**src1b**, cv::Mat &**dst1b**,double * **coeData**=NULL,int **FilterSize**=7);
 
 Parameters: 
 * **src1b** - The source image, and it should be CV_8UC1.
@@ -116,5 +116,5 @@ Parameters:
 
 Example:
 
-    LiebermanAllebach1997(src,dst);
+    directbinarysearch::LiebermanAllebach1997(src,dst);
 
