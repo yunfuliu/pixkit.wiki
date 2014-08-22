@@ -269,12 +269,12 @@ Local contrast enhancement.
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
-**C++:** bool AHE1974(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blocksize**)
+**C++:** bool AHE1974(const cv::Mat &**src1b**,cv::Mat &**dst1b**,const cv::Size **blockSize**)
 
 Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **blocksize** - Block size.
+* **src1b** - The source image in CV_8UC1 format.
+* **dst1b** - The destination image in CV_8UC1 format.
+* **blockSize** - Block size.
 
 
 ### [local]  CLAHE1987
