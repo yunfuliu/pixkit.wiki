@@ -167,6 +167,27 @@ Example:
     WadudKabirDewanChae2007(src,dst,1);
 
 
+### [local] FAHE2006
+Regional contrast enhancement. This function enhances a totally same result as that of the AHE1974, yet an extremely low complexity is required.
+
+**[Abbr]** fast adaptive histogram equalization (FAHE)
+
+**[Reference]** _Z. Wang and J. Tao, "A fast implementation of adaptive histogram equalization," in Proc. ICSP, 2006._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
+
+**C++:** bool enhancement::local::**FAHE2006**(const cv::Mat &**src1b**,cv::Mat &**dst1b**,cv::Size **blockSize**)
+
+Parameters:
+* **src1b** - The source image in CV_8UC1.
+* **dst1b** - The destination image in CV_8UC1.
+* **blockSize** - Block size, and it allows only odd size.
+
+Example:
+
+    enhancement::local::FAHE2006(src,dst,Size(11,11));
+
+
 ### [local] LambertiMontrucchioSanna2006			
 Local contrast enhancement, KimKimHwang2001 POSHE's improvement.
 		
