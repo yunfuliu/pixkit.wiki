@@ -78,7 +78,7 @@ Calculate image similarity by human vision system psnr.
 
 **[nickname]** HPSNR
 
-**C++:** float HPSNR(const cv::Mat &**src1**,const cv::Mat &**src2**,double**sd**)
+**C++:** float HPSNR(const cv::Mat &**src1**,const cv::Mat &**src2**,double **sd**)
 
 Parameters:
 * **src1** - The source 1 image.
@@ -91,3 +91,28 @@ Example:
     float hpsnr = HPSNR(src1,src2,sd);
 
 
+**[nickname]** SSIM
+
+**C++:** float SSIM(const cv::Mat &**src1**, const cv::Mat &**src2**)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+
+Example:
+
+    float ssim = SSIM(src1,src2);
+
+**[nickname]** MSSIM
+
+**C++:** float MSSIM(const cv::Mat &**src1**, const cv::Mat &**src2**, int **HVSsize**=11)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+* **HVSsize** - The value of HVS filter size.(default value = 11)
+
+Example:
+
+    float mssim = MSSIM(src1,src2);
+    float mssim = MSSIM(src1,src2,hvsSize);
