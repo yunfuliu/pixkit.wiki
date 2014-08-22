@@ -7,7 +7,7 @@ Local contrast enhancement.
 
 **[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
 
-**C++:** bool MSRCR(const cv::Mat &src,cv::Mat &dst);
+**C++:** bool **MSRCR**(const cv::Mat &**src**,cv::Mat &**dst**);
 
 Parameters:
 * **src** - The source image.
