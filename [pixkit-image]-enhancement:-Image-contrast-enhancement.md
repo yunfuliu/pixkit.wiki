@@ -1,4 +1,4 @@
-### [local] MSRCR
+### [local] MSRCR1997
 Local contrast enhancement.
 
 **[Abbr]** Multi-Scale Retinex with Color Restoration (MSRCR)
@@ -7,7 +7,7 @@ Local contrast enhancement.
 
 **[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
 
-**C++:** bool **MSRCR**(const cv::Mat &**src**,cv::Mat &**dst**);
+**C++:** bool **MSRCR1997**(const cv::Mat &**src**,cv::Mat &**dst**);
 
 Parameters:
 * **src** - The source image.
@@ -15,7 +15,7 @@ Parameters:
 
 Example:
 
-    MSRCR(input,output);
+    MSRCR1997(input,output);
 
 
 
