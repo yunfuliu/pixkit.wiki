@@ -1,18 +1,17 @@
-### [local]  MSRCR
+### [local] MSRCR
 Local contrast enhancement.
 
-**[Abbr]** Multi-Scale Retinex with Color Restoration(MSRCR)
+**[Abbr]** Multi-Scale Retinex with Color Restoration (MSRCR)
 
-**[Reference]**  D. J. Jobson, Z.-U. Rahman, and G. A. Woodell, “A multiscale retinex for bridging the gap between color images and the human observation of scenes,” IEEE Trans. Image Process., vol. 6, no. 7, pp. 965–976, Jul. 1997. 
+**[Reference]**  _D. J. Jobson, Z.-U. Rahman, and G. A. Woodell, “A multiscale retinex for bridging the gap between color images and the human observation of scenes,” IEEE Trans. Image Process., vol. 6, no. 7, pp. 965–976, Jul. 1997._ 
 
-**[Developer]** 
+**[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
 
 **C++:** bool MSRCR(const cv::Mat &src,cv::Mat &dst);
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-
 
 Example:
 
