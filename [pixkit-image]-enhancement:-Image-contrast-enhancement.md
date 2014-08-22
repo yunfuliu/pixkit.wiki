@@ -3,9 +3,7 @@ Local contrast enhancement.
 
 **[Abbr]** Multi-Scale Retinex with Color Restoration(MSRCR)
 
-**[Reference]** A multi-scale   
- * Retinex for bridging the gap between color images and the   
- * human observation of scenes
+**[Reference]** A multi-scale Retinex for bridging the gap between color images and the human observation of scenes
 
 **[Developer]** 
 
