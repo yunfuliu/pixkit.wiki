@@ -260,16 +260,16 @@ Example:
     GlobalHistogramEqualization1992(src,dst);
 
 
-### [local] LocalHistogramEqualization1992
+### [local] AHE1974
 Local contrast enhancement.
 
-**[Abbr]** Local histogram equalization (LHE) or adaptive histogram equalization (AHE)
+**[Abbr]** Adaptive histogram equalization (AHE)
 
-**[Reference]** _R. C. Gonzalez and R. E. Woods, Digital Image Processing, 2nd ed., Reading, MA: Addison-Wesley, 1992._
+**[Reference]** _D. J. Ketcham, R. W. Lowe & J. W. Weber: Image enhancement techniques for cockpit displays. Tech. rep., Hughes Aircraft. 1974._
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
-**C++:** bool LocalHistogramEqualization1992(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blocksize**)
+**C++:** bool AHE1974(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blocksize**)
 
 Parameters:
 * **src** - The source image.
