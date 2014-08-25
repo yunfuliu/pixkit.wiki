@@ -3,7 +3,7 @@ Read the training set data.
 
 **[Abbr]** Read the training set data (readTrain).
 
-**[Reference]** _ Non _
+**[Reference]**  _ Non _
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
