@@ -7,15 +7,13 @@ Conventional K-Nearest Neighbor Algorithm.
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** bool thresholding::**LAT2011**(const cv::Mat &**src**,cv::Mat &**dst**, int **windowSize**, int **k**)
-**C++:** bool classification::**KNN**(std::vector<SSample> &**sample**,cv::Mat &**dst**, const std::vector<SSample> &**dataset**, int **k**)
+**C++:** bool classification::**KNN**(std::vector<SSample> &**sample**,std::vector<SSample> &**dataset**, int **k**)
 
 Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **windowSize** - Window size.
-* **K** - It's a bias to control the adaptation level for different threshold value. Its range is [0,1]. 
+* **sample** - The testing data.
+* **dataset** - The training data.
+* **K** - K-closest (in some distance sense) neighbors from the training set posses. 
 
 Example:
 
-    LAT2011(src,dst,9,0.0001);
+    KNN(sample,dataset,k);
