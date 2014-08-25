@@ -16,7 +16,5 @@ Parameters:
 
 Example:
 
-    readTrain(dataset, "XXXXX.txt");
-or
-    string file1 = "XXXXX.txt";
-    readTrain(dataset, file1.c_str());
+    readTrain(dataset, "XXXXX.txt"); or tring file1 = "XXXXX.txt"; readTrain(dataset, file1.c_str());
+
