@@ -8,6 +8,7 @@ Conventional K-Nearest Neighbor Algorithm.
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
 **C++:** bool thresholding::**LAT2011**(const cv::Mat &**src**,cv::Mat &**dst**, int **windowSize**, int **k**)
+**C++:** bool classification::**KNN**(std::vector<SSample> &**sample**,cv::Mat &**dst**, const std::vector<SSample> &**dataset**, int **k**)
 
 Parameters:
 * **src** - The source image.
