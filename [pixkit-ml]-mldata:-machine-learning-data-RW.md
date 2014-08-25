@@ -3,6 +3,15 @@ Read the training set data.
 
 **[Abbr]** Read the training set data (readTrain).
 
+**[Type]** Class-number feature1 feature2 feature3 ...
+
+Example:
+    pixkit::Timer tmr1("c1");
+    Iris-setosa 5.100000 3.500000 1.400000 0.200000 
+    Iris-setosa 4.900000 3.000000 1.400000 0.200000 
+    Iris-setosa 4.700000 3.200000 1.300000 0.200000 
+    Iris-setosa 4.600000 3.100000 1.500000 0.200000 
+    Iris-setosa 5.000000 3.600000 1.400000 0.200000 
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
