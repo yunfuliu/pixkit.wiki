@@ -8,6 +8,14 @@ Conventional K-Nearest Neighbor Algorithm.
 
 **[Reference]** _Nigsch F, Bender A, van Buuren B, Tissen J, Nigsch E, Mitchell JB (2006). "Melting point prediction employing k-nearest neighbor algorithms and genetic parameter optimization". Journal of Chemical Information and Modeling 46 (6): 2412–2422._
 
+**C++:** struct **SSample**()
+
+Operations:
+* std::string **classnumber**
+  - **classnumber** - Each features vector belong to one class.
+* std::vector < double > **features**
+  - **name** - Name of the saved CT.
+
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
 **C++:** bool classification::**KNN**(std::vector<SSample> &**sample**,std::vector<SSample> &**dataset**, int **k**)
