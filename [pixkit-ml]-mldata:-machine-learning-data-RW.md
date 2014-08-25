@@ -53,8 +53,7 @@ Example:
     readTest(dataset, file.c_str());
 
 ### write
-Result of machine learning data with class number and its feature vector from classification procedure.
-
+Write out the results of machine learning data with a class number and its feature vector from classification procedure.
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
