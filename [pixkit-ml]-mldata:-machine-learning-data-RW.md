@@ -33,6 +33,14 @@ Read the testing set data.
 **[Abbr]**
 Read the testing set data (readTest).
 
+**[Type]** feature1 feature2 feature3 ...
+
+Example 1:
+
+    5.200000 3.500000 1.500000 0.200000 
+    5.500000 4.200000 1.400000 0.200000
+    6.500000 2.800000 4.600000 1.500000 
+    5.700000 2.800000 4.500000 1.300000
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
@@ -52,6 +60,15 @@ Write the output result.
 
 **[Abbr]**
 Write the output information (write).
+
+**[Type]** Class-number feature1 feature2 feature3 ...
+
+Example 1:
+
+    Iris-setosa 5.200000 3.500000 1.500000 0.200000
+    Iris-setosa 5.500000 4.200000 1.400000 0.200000
+    Iris-versicolor 6.500000 2.800000 4.600000 1.500000 
+    Iris-versicolor 5.700000 2.800000 4.500000 1.300000
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
