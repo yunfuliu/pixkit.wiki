@@ -90,6 +90,8 @@ Example:
     float hpsnr = HPSNR(src1,src2);
     float hpsnr = HPSNR(src1,src2,sd);
 
+### SSIM
+Structural Similarity Image Quality Assessment for grayscale images.
 
 **[nickname]** SSIM
 
@@ -104,6 +106,10 @@ Parameters:
 Example:
 
     float ssim = SSIM(src1,src2);
+
+
+***MSSIM
+Structural Similarity Image Quality Assessment with HVS filter for grayscale images.
 
 **[nickname]** MSSIM
 
