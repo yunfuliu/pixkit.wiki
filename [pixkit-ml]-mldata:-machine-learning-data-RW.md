@@ -12,6 +12,7 @@ Read the training set data / Read the testing set data / Write the output inform
 **C++:** void mldata::**write**(std::vector<pixkit::classification::SSample>& **data**, const std::string **file**)
 
 Parameters:
+readTrain / readTest
 * **data** - Input the **file** data into the vector of data.
 * **file** - The file Name.
 
