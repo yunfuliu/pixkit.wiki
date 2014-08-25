@@ -63,7 +63,7 @@ Write the output information (write).
 
 **[Type]** Class-number feature1 feature2 feature3 ...
 
-Example of **Type**:
+Example of output **Type**:
 
     Iris-setosa 5.200000 3.500000 1.500000 0.200000
     Iris-setosa 5.500000 4.200000 1.400000 0.200000
