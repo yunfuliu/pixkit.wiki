@@ -14,7 +14,8 @@ Operations:
 * std::string **classnumber**
   - **classnumber** - Each features vector belong to one class.
 * std::vector < double > **features**
-  - **name** - Name of the saved CT.
+  - **features** - Characteristics of each **classnumber** .
+
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
