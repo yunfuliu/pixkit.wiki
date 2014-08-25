@@ -1,5 +1,5 @@
 ### readTrain / readTest / write
-Read the training set data / Read the testing set data / Write the output information.
+Read the training set data / Write the output information.
 
 **[Abbr]** Read the training set data (readTrain) / Read the testing set data (readTest) / Write the output information (write) .
 
@@ -21,3 +21,12 @@ Example:
 
     readTrain(dataset, "XXXXX.txt"); or tring file1 = "XXXXX.txt"; readTrain(dataset, file1.c_str());
 
+### readTest
+Read the testing set data 
+
+**[Abbr]**
+Read the testing set data (readTest)
+
+**[Reference]** _ Non _
+
+**[Developer]** Li-Ying Chang (dogru333338@gmail.com)
