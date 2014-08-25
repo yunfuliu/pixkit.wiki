@@ -5,7 +5,7 @@ Read the training set data.
 
 **[Type]** Class-number feature1 feature2 feature3 ...
 
-Example 1:
+Example of **Type**:
 
     Iris-setosa 5.100000 3.500000 1.400000 0.200000 
     Iris-setosa 4.900000 3.000000 1.400000 0.200000
@@ -35,7 +35,7 @@ Read the testing set data (readTest).
 
 **[Type]** feature1 feature2 feature3 ...
 
-Example 1:
+Example of **Type** :
 
     5.200000 3.500000 1.500000 0.200000 
     5.500000 4.200000 1.400000 0.200000
@@ -63,7 +63,7 @@ Write the output information (write).
 
 **[Type]** Class-number feature1 feature2 feature3 ...
 
-Example 1:
+Example of **Type**:
 
     Iris-setosa 5.200000 3.500000 1.500000 0.200000
     Iris-setosa 5.500000 4.200000 1.400000 0.200000
