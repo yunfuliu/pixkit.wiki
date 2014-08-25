@@ -60,7 +60,7 @@ Example:
 Halftone image with error diffusion technique.<br>
 **[Reference]** _R. W. Floyd and L. Steinberg, “An adaptive algorithm for spatial gray scale,” in proc. SID 75 Digest. Society for information Display, pp. 36-37, 1975._
 
-**C++:** bool **FloydSteinberg1975**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **Raster**)
+**C++:** bool **FloydSteinberg1975**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE **scan_type** = Raster)
 
 Parameters:
 * **src** - The source image.
@@ -76,7 +76,7 @@ Example:
 Halftone image with error diffusion technique.<br>
 **[Reference]** _J. F. Jarvis, C. N. Judice, and W. H. Ninke, “A survey of techniques for the display of continuous-tone pictures on bilevel displays,” Comp. Graph. Image Proc., 5(1), pp. 13-40, 1976._
 
-**C++:** bool **Jarvis1976**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **Raster**)
+**C++:** bool **Jarvis1976**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster))
 
 Parameters:
 * **src** - The source image.
@@ -92,7 +92,7 @@ Example:
 Halftone image with error diffusion technique.<br>
 **[Reference]** _P. Stucki, “MECCA-A multiple-error correcting computation algorithm for bilevel image hardcopy reproduction,” Res. Rep. RZ1060, IBM Res. Lab., Zurich, Switzerland, 1981._
 
-**C++:** bool **Stucki1981**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **Raster**)
+**C++:** bool **Stucki1981**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster))
 
 Parameters:
 * **src** - The source image.
@@ -108,7 +108,7 @@ Example:
 Halftone image with error diffusion technique.<br>
 **[Reference]** _J. N. Shiau and Z. Fan, “A set of easily implementable coefficients in error diffusion with reduced worm artifacts,” SPIE, 2658: 222-225, 1996.._
 
-**C++:** bool **ShiauFan1996**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **Raster**)
+**C++:** bool **ShiauFan1996**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster))
 
 Parameters:
 * **src** - The source image.
