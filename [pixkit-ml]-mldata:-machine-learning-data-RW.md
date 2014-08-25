@@ -41,7 +41,7 @@ Example:
     readTest(sample, "XXXXX.txt"); or String file = "XXXXX.txt"; readTest(sample, file.c_str());
 
 ### write
-Write the output information.
+Write the output result.
 
 **[Abbr]**
 Write the output information (write).
