@@ -75,4 +75,8 @@ Such as an instance with four samples and each has four features as below,
 
 Example:
 
-    write(sample, "XXXXX.txt"); or String file = "XXXXX.txt"; write(sample,file.c_str());
+    write(dataset, "a.txt");
+    // or    
+    string file = "a.txt"; 
+    write(dataset, file.c_str());
+    
