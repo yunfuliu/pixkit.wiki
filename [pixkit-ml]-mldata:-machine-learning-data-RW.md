@@ -53,7 +53,7 @@ Example:
     readTest(dataset, file.c_str());
 
 ### write
-Write the output result.
+Result of machine learning data with class number and its feature vector from a specific file.
 
 **[Abbr]**
 Write the output information (write).
