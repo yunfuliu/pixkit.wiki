@@ -27,7 +27,7 @@ Read the testing set data (readTest).
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** void mldata::**readTest**(std::vector <pixkit::classification::SSample>& **data**, const std::string **file**)
+**C++:** void mldata::**readTest**(std::vector < pixkit::classification::SSample >& **data**, const std::string **file**)
 
 Parameters:
 
@@ -46,7 +46,7 @@ Write the output information (write).
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** void mldata::**write**(std::vector <pixkit::classification::SSample>& **data**, const std::string **file**)
+**C++:** void mldata::**write**(std::vector < pixkit::classification::SSample >& **data**, const std::string **file**)
 
 Parameters:
 
