@@ -1,7 +1,7 @@
 ### readTrain
 Read the training set data.
 
-**[Abbr]** Read the training set data (readTrain) / Read the testing set data (readTest) / Write the output information (write) .
+**[Abbr]** Read the training set data (readTrain).
 
 **[Reference]** _ Non _
 
