@@ -78,7 +78,7 @@ Calculate image similarity by human vision system psnr.
 
 **[nickname]** HPSNR
 
-**C++:** float HPSNR(const cv::Mat &**src1**,const cv::Mat &**src2**,double **sd**)
+**C++:** float HPSNR(const cv::Mat &**src1**,const cv::Mat &**src2**,double **sd**=1.)
 
 Parameters:
 * **src1** - The source 1 image.
@@ -89,6 +89,38 @@ Example:
 
     float hpsnr = HPSNR(src1,src2);
     float hpsnr = HPSNR(src1,src2,sd);
+
+### GaussianDiff
+Display the difference of two Gaussian blurred images.
+
+**[nickname]** GaussianDiff
+
+**[Reference]** _C. Schmaltz, P. Gwosdek, A. Bruhn, and J. Weickert, “Electrostatic halftoning,” Computer Graphics Forum, vol. 29, no. 8, pp. 2313-2327, 2010._
+
+**C++:** bool GaussianDiff(cv::InputArray &**_src1**,cv::InputArray &**_src2**,double **sd**=1.)
+
+Parameters:
+* **_src1** - The source 1 inputArray.
+* **_src2** - The source 2 inputArray.
+* **sd** - The value of standard deviation for Gaussian filter.(default value = 1.0)
+
+Example:
+
+    GaussianDiff(src1,src2);
+    GaussianDiff(src1,src2,sd);
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### SSIM
 Structural Similarity Image Quality Assessment for grayscale images.
