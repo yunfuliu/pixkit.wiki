@@ -6,7 +6,7 @@ Read the training set data.
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** void mldata::**readTrain**(std::vector <pixkit::classification::SSample>& **data**, const std::string **file**)
+**C++:** void mldata::**readTrain**(std::vector < pixkit::classification::SSample >& **data**, const std::string **file**)
 
 Parameters:
 
