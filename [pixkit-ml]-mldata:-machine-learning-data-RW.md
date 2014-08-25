@@ -5,13 +5,21 @@ Read the training set data.
 
 **[Type]** Class-number feature1 feature2 feature3 ...
 
-Example:
+Example 1:
+
     pixkit::Timer tmr1("c1");
-    Iris-setosa 5.100000 3.500000 1.400000 0.200000 
-    Iris-setosa 4.900000 3.000000 1.400000 0.200000 
-    Iris-setosa 4.700000 3.200000 1.300000 0.200000 
-    Iris-setosa 4.600000 3.100000 1.500000 0.200000 
-    Iris-setosa 5.000000 3.600000 1.400000 0.200000 
+    for(int i=0;i<5;i++){
+        tmr1.Start();
+        func();
+        tmr1.StopAndReport();
+    }
+    /////////////////////////
+    // output
+    [c1] CumuTime: 0.0349389s, #run:    1, AvgTime: 0.0349389s
+    [c1] CumuTime: 0.0566038s, #run:    2, AvgTime: 0.0283019s
+    [c1] CumuTime: 0.0779796s, #run:    3, AvgTime: 0.0259932s
+    [c1] CumuTime: 0.0995171s, #run:    4, AvgTime: 0.0248793s
+    [c1] CumuTime: 0.121104s, #run:    5, AvgTime: 0.0242207s
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
