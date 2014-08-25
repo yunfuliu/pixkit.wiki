@@ -90,6 +90,7 @@ Example:
     float hpsnr = HPSNR(src1,src2);
     float hpsnr = HPSNR(src1,src2,sd);
 
+
 ### GaussianDiff
 Display the difference of two Gaussian blurred images.
 
@@ -110,16 +111,22 @@ Example:
     GaussianDiff(src1,src2,sd);
 
 
+### spectralAnalysis_Bartlett
+Get averaged power spectrum density by DFT.
 
+**[nickname]** spectralAnalysis_Bartlett
 
+**[Reference]** _M. S. Bartlett, "The spectral analysis of two-dimensional point processes," Biometrika, Dec. 1964._
 
+**C++:** bool spectralAnalysis_Bartlett(cv::InputArray &_src,cv::OutputArray &_dst)
 
+Parameters:
+* **_src** - The source inputArray, and it should be generated from a constant grayscale with size of 256x(256x10).
+* **_dst** - The destination inputArray, and it should be 256x256.
 
+Example:
 
-
-
-
-
+    spectralAnalysis_Bartlett(_src,_dst);
 
 
 ### SSIM
