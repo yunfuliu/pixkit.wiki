@@ -93,6 +93,8 @@ Example:
 
 **[nickname]** SSIM
 
+**[Reference]** _Zhou Wang, Eero P. Simoncelli1 and Alan C. Bovik, "Multi-scale Structural Similarity for Image Quality Assessment," in Proc. IEEE Asilomar Conf. Singals, Syst., Comput., Pacific Grove, CA, vol. 2, pp.1398-1402, Nov 2003._
+
 **C++:** float SSIM(const cv::Mat &**src1**, const cv::Mat &**src2**)
 
 Parameters:
@@ -104,6 +106,8 @@ Example:
     float ssim = SSIM(src1,src2);
 
 **[nickname]** MSSIM
+
+**[Reference]** _Zhou Wang, Eero P. Simoncelli1 and Alan C. Bovik, "Multi-scale Structural Similarity for Image Quality Assessment," in Proc. IEEE Asilomar Conf. Singals, Syst., Comput., Pacific Grove, CA, vol. 2, pp.1398-1402, Nov 2003._
 
 **C++:** float MSSIM(const cv::Mat &**src1**, const cv::Mat &**src2**, int **HVSsize**=11)
 
