@@ -30,15 +30,6 @@ Read machine learning data with its feature vector from a specific file.
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**[Type]** feature1 feature2 feature3 ...
-
-Example of **Type** :
-
-    5.200000 3.500000 1.500000 0.200000 
-    5.500000 4.200000 1.400000 0.200000
-    6.500000 2.800000 4.600000 1.500000 
-    5.700000 2.800000 4.500000 1.300000
-
 **C++:** void mldata::**readTest**(std::vector < pixkit::classification::SSample >& **data**, const std::string **file**)
 
 Parameters:
@@ -56,7 +47,10 @@ Such as an instance with four features as below,
 
 Example:
 
-    readTest(sample, "XXXXX.txt"); or String file = "XXXXX.txt"; readTest(sample, file.c_str());
+    readTest(dataset, "a.txt");
+    // or    
+    string file = "a.txt"; 
+    readTest(dataset, file.c_str());
 
 ### write
 Write the output result.
