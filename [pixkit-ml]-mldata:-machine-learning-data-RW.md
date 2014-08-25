@@ -16,7 +16,7 @@ Parameters:
 
 Example:
 
-    readTrain(dataset, "XXXXX.txt"); or String file1 = "XXXXX.txt"; readTrain(dataset, file1.c_str());
+    readTrain(dataset, "XXXXX.txt"); or String file = "XXXXX.txt"; readTrain(dataset, file.c_str());
 
 ### readTest
 Read the testing set data.
