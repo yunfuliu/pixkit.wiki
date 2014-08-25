@@ -76,12 +76,12 @@ Example:
 Halftone image with error diffusion technique.<br>
 **[Reference]** _J. F. Jarvis, C. N. Judice, and W. H. Ninke, “A survey of techniques for the display of continuous-tone pictures on bilevel displays,” Comp. Graph. Image Proc., 5(1), pp. 13-40, 1976._
 
-**C++:** bool **Jarvis1976**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster))
+**C++:** bool **Jarvis1976**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **ScanOrder_TYPE** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
 
 Example:
 
@@ -92,12 +92,12 @@ Example:
 Halftone image with error diffusion technique.<br>
 **[Reference]** _P. Stucki, “MECCA-A multiple-error correcting computation algorithm for bilevel image hardcopy reproduction,” Res. Rep. RZ1060, IBM Res. Lab., Zurich, Switzerland, 1981._
 
-**C++:** bool **Stucki1981**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster))
+**C++:** bool **Stucki1981**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **ScanOrder_TYPE** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
 
 Example:
 
@@ -108,12 +108,12 @@ Example:
 Halftone image with error diffusion technique.<br>
 **[Reference]** _J. N. Shiau and Z. Fan, “A set of easily implementable coefficients in error diffusion with reduced worm artifacts,” SPIE, 2658: 222-225, 1996.._
 
-**C++:** bool **ShiauFan1996**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster))
+**C++:** bool **ShiauFan1996**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **ScanOrder_TYPE** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
 
 Example:
 
@@ -134,6 +134,7 @@ Example:
 
     Ostromoukhov2001(src,dst);
 
+
 ### [errordiffusion] ZhouFang2003
 Halftone image with error diffusion technique.<br>
 **[Reference]** _B. Zhou and X. Fang, "Improving mid-tone quality of variable coefficient error diffusion using threshold modulation," ACM Trans. on Graphics, 2003._
@@ -147,6 +148,23 @@ Parameters:
 Example:
 
     ZhouFang2003(src,dst);
+
+
+### [ordereddithering] Ulichney1987
+Halftone image with ordered dithering technique.<br>
+**[Reference]** _R. Ulichney, Digital halftoning, Cambridge, MA: MIT Press, 1987._
+
+**C++:** bool **Ulichney1987**(const cv::Mat &**src**, cv::Mat &**dst**, DitherArray_TYPE **odtype** = DispersedDot)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **odtype** -  There are two types can be selected: 1. DispersedDot, 2. ClusteredDotand, to change the dithering array.(default value = DispersedDot)
+
+Example:
+
+    Ulichney1987(src,dst,Raster);
+
 
 ### [ordereddithering] KackerAllebach1998
 Halftone image with ordered dithering technique.<br>
