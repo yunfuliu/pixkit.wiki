@@ -7,7 +7,7 @@ Read machine learning data with class number and its feature vector from a speci
 
 Parameters:
 
-* **data** - Training data. Notably, it should be in the format of pixkit::classification::SSample. 
+* **data** - Training data. Notably, it should be in the format of [pixkit::classification::SSample](https://github.com/yunfuliu/pixkit/wiki/%5Bpixkit-ml%5D-classification:-Data-classification#struct-ssample). 
 * **file** - File name.
 
 **[Data format]** Class-number feature1 feature2 feature3 ...  
@@ -34,7 +34,7 @@ Read machine learning data with its feature vector from a specific file.
 
 Parameters:
 
-* **data** - Testing data. Notably, it should be in the format of pixkit::classification::SSample. 
+* **data** - Testing data. Notably, it should be in the format of [pixkit::classification::SSample](https://github.com/yunfuliu/pixkit/wiki/%5Bpixkit-ml%5D-classification:-Data-classification#struct-ssample). 
 * **file** - File name.
 
 **[Data format]** feature1 feature2 feature3 ...  
@@ -61,7 +61,7 @@ Write out the results of machine learning data with a class number and its featu
 
 Parameters:
 
-* **data** - Output the final data into the **file**.
+* **data** - Output the final data into the **file**. Notably, it should be in the format of [pixkit::classification::SSample](https://github.com/yunfuliu/pixkit/wiki/%5Bpixkit-ml%5D-classification:-Data-classification#struct-ssample).
 * **file** - The file Name.
 
 **[Output of data format]** Class-number feature1 feature2 feature3 ...  
