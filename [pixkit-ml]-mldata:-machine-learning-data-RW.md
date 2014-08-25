@@ -34,8 +34,8 @@ Read machine learning data with its feature vector from a specific file.
 
 Parameters:
 
-* **data** - Input the **file** data into the vector of data.
-* **file** - The file Name.
+* **data** - Testing data. Notably, it should be in the format of pixkit::classification::SSample. 
+* **file** - File name.
 
 **[Data format]** feature1 feature2 feature3 ...  
 Such as an instance with four features as below,
