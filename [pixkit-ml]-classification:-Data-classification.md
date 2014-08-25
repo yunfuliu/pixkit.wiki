@@ -25,7 +25,7 @@ Conventional K-Nearest Neighbor Algorithm.
 Parameters:
 * **sample** - The testing data. Notably, the length of feature vector should be identical to that of the **dataset**.
 * **dataset** - The training data. Notably, the length of feature vector should be identical to that of the **sample**.
-* **K** - K-closest (in some distance sense) neighbors from the training set posses. 
+* **k** - K-closest (in some distance sense) neighbors from the training set posses. 
 
 Example:
 
