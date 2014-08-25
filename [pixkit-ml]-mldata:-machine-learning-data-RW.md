@@ -25,7 +25,7 @@ Read the testing set data.
 **[Abbr]**
 Read the testing set data (readTest).
 
-**[Reference]** _ Non _
+**[Reference]** _Non_
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
@@ -46,7 +46,7 @@ Write the output information.
 **[Abbr]**
 Write the output information (write).
 
-**[Reference]** _ Non _
+**[Reference]** _Non_
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
