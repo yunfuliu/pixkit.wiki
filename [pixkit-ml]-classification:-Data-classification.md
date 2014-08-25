@@ -1,4 +1,4 @@
-### struct SSample
+### [struct] SSample
 This is a common struct for all classification algorithms for storing their class number and corresponding feature vector. 
 
 **C++:** struct **SSample**()
@@ -23,8 +23,8 @@ Conventional K-Nearest Neighbor Algorithm.
 **C++:** bool classification::**KNN**(std::vector<SSample> &**sample**,std::vector<SSample> &**dataset**, int **k**)
 
 Parameters:
-* **sample** - The testing data.
-* **dataset** - The training data.
+* **sample** - The testing data. Notably, the length of feature vector should be identical to that of the **dataset**.
+* **dataset** - The training data. Notably, the length of feature vector should be identical to that of the **sample**.
 * **K** - K-closest (in some distance sense) neighbors from the training set posses. 
 
 Example:
