@@ -55,17 +55,6 @@ Example:
 ### write
 Result of machine learning data with class number and its feature vector from a specific file.
 
-**[Abbr]**
-Write the output information (write).
-
-**[Type]** Class-number feature1 feature2 feature3 ...
-
-Example of output **Type**:
-
-    Iris-setosa 5.200000 3.500000 1.500000 0.200000
-    Iris-setosa 5.500000 4.200000 1.400000 0.200000
-    Iris-versicolor 6.500000 2.800000 4.600000 1.500000 
-    Iris-versicolor 5.700000 2.800000 4.500000 1.300000
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
@@ -75,6 +64,14 @@ Parameters:
 
 * **data** - Output the final data into the **file**.
 * **file** - The file Name.
+
+**[Output of data format]** Class-number feature1 feature2 feature3 ...  
+Such as an instance with four samples and each has four features as below,
+
+    Iris-setosa 5.200000 3.500000 1.500000 0.200000
+    Iris-setosa 5.500000 4.200000 1.400000 0.200000
+    Iris-versicolor 6.500000 2.800000 4.600000 1.500000 
+    Iris-versicolor 5.700000 2.800000 4.500000 1.300000
 
 Example:
 
