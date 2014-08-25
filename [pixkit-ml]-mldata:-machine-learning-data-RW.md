@@ -1,5 +1,5 @@
-### readTrain 
-Read the training set data.
+### readTrain / readTest / write
+Read the training set data / Read the testing set data / Write the output information.
 
 **[Abbr]** Read the training set data (readTrain)
 
