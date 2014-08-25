@@ -28,8 +28,7 @@ Example:
 ### readTest
 Read machine learning data with its feature vector from a specific file.
 
-**[Abbr]**
-Read the testing set data (readTest).
+**[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
 **[Type]** feature1 feature2 feature3 ...
 
@@ -40,14 +39,20 @@ Example of **Type** :
     6.500000 2.800000 4.600000 1.500000 
     5.700000 2.800000 4.500000 1.300000
 
-**[Developer]** Li-Ying Chang (dogru333338@gmail.com)
-
 **C++:** void mldata::**readTest**(std::vector < pixkit::classification::SSample >& **data**, const std::string **file**)
 
 Parameters:
 
 * **data** - Input the **file** data into the vector of data.
 * **file** - The file Name.
+
+**[Data format]** feature1 feature2 feature3 ...  
+Such as an instance with four features as below,
+
+    5.200000 3.500000 1.500000 0.200000 
+    5.500000 4.200000 1.400000 0.200000
+    6.500000 2.800000 4.600000 1.500000 
+    5.700000 2.800000 4.500000 1.300000
 
 Example:
 
