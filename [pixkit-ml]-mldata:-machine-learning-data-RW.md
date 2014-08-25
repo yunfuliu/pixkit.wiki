@@ -3,11 +3,10 @@ Read the training set data.
 
 **[Abbr]** Read the training set data (readTrain).
 
-**[Reference]** _Non_
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** void mldata::**readTrain**(std::vector<pixkit::classification::SSample>& **data**, const std::string **file**)
+**C++:** void mldata::**readTrain**(std::vector <pixkit::classification::SSample>& **data**, const std::string **file**)
 
 Parameters:
 
@@ -17,7 +16,7 @@ Parameters:
 
 Example:
 
-    readTrain(dataset, "XXXXX.txt"); or tring file1 = "XXXXX.txt"; readTrain(dataset, file1.c_str());
+    readTrain(dataset, "XXXXX.txt"); or String file1 = "XXXXX.txt"; readTrain(dataset, file1.c_str());
 
 ### readTest
 Read the testing set data.
@@ -25,11 +24,10 @@ Read the testing set data.
 **[Abbr]**
 Read the testing set data (readTest).
 
-**[Reference]** _Non_
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** void mldata::**readTest**(std::vector<pixkit::classification::SSample>& **data**, const std::string **file**)
+**C++:** void mldata::**readTest**(std::vector <pixkit::classification::SSample>& **data**, const std::string **file**)
 
 Parameters:
 
@@ -46,11 +44,9 @@ Write the output result.
 **[Abbr]**
 Write the output information (write).
 
-**[Reference]** _Non_
-
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
-**C++:** void mldata::**write**(std::vector<pixkit::classification::SSample>& **data**, const std::string **file**)
+**C++:** void mldata::**write**(std::vector <pixkit::classification::SSample>& **data**, const std::string **file**)
 
 Parameters:
 
