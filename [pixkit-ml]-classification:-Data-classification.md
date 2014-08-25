@@ -3,7 +3,10 @@ Conventional K-Nearest Neighbor Algorithm.
 
 **[Abbr]** Conventional K-Nearest Neighbor Algorithm (KNN)
 
-**[Reference]** _[1] T.M. Mitchell, Machine Learning, McGraw-Hill, NewYork, 1997._ _[2] Nigsch F, Bender A, van Buuren B, Tissen J, Nigsch E, Mitchell JB (2006). "Melting point prediction employing k-nearest neighbor algorithms and genetic parameter optimization". Journal of Chemical Information and Modeling 46 (6): 2412–2422._ 
+**[Reference]** _T. M. Mitchell, Machine Learning, McGraw-Hill, NewYork, 1997._ 
+
+
+**[Reference]** _Nigsch F, Bender A, van Buuren B, Tissen J, Nigsch E, Mitchell JB (2006). "Melting point prediction employing k-nearest neighbor algorithms and genetic parameter optimization". Journal of Chemical Information and Modeling 46 (6): 2412–2422._
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
