@@ -3,7 +3,7 @@ Read the training set data.
 
 **[Abbr]** Read the training set data (readTrain).
 
-**[Reference]**  _ Non. _
+**[Reference]** _J. M. Guo and Y. F. Liu  "Improved Block Truncation Coding Using Optimized Dot Diffusion",  IEEE Trans. Image Process.,  vol. 23,  no. 3,  pp.1269-1275, 2014._
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
