@@ -1,17 +1,5 @@
 ### readTrain
-Read the training set data.
-
-**[Abbr]** Read the training set data (readTrain).
-
-**[Type]** Class-number feature1 feature2 feature3 ...
-
-Example of **Type**:
-
-    Iris-setosa 5.100000 3.500000 1.400000 0.200000 
-    Iris-setosa 4.900000 3.000000 1.400000 0.200000
-    Iris-versicolor 7.000000 3.200000 4.700000 1.400000
-    Iris-versicolor 6.400000 3.200000 4.500000 1.500000 
-    
+Read machine learning data with class number and its feature vector from a specific file.
 
 **[Developer]** Li-Ying Chang (dogru333338@gmail.com)
 
@@ -19,13 +7,23 @@ Example of **Type**:
 
 Parameters:
 
-* **data** - Input the **file** data into the vector of data.
-* **file** - The file Name.
+* **data** - Training data. Notably, it should be in the format of pixkit::classification::SSample. 
+* **file** - File name.
 
+**[Data format]** Class-number feature1 feature2 feature3 ...  
+Such as an instance with four samples and each has four features as below,
+
+    Iris-setosa 5.100000 3.500000 1.400000 0.200000 
+    Iris-setosa 4.900000 3.000000 1.400000 0.200000
+    Iris-versicolor 7.000000 3.200000 4.700000 1.400000
+    Iris-versicolor 6.400000 3.200000 4.500000 1.500000 
 
 Example:
 
-    readTrain(dataset, "XXXXX.txt"); or String file = "XXXXX.txt"; readTrain(dataset, file.c_str());
+    readTrain(dataset, "a.txt");
+    // or    
+    string file = "a.txt"; 
+    readTrain(dataset, file.c_str());
 
 ### readTest
 Read the testing set data.
