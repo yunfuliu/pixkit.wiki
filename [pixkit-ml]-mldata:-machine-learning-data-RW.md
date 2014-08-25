@@ -26,7 +26,7 @@ Example:
     readTrain(dataset, file.c_str());
 
 ### readTest
-Read the testing set data.
+Read machine learning data with its feature vector from a specific file.
 
 **[Abbr]**
 Read the testing set data (readTest).
