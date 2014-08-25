@@ -108,7 +108,7 @@ Example:
     float ssim = SSIM(src1,src2);
 
 
-***MSSIM
+###MSSIM
 Structural Similarity Image Quality Assessment with HVS filter for grayscale images.
 
 **[nickname]** MSSIM
