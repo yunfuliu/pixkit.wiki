@@ -87,7 +87,6 @@ Parameters:
 
 Example:
 
-    float hpsnr = HPSNR(src1,src2);
     float hpsnr = HPSNR(src1,src2,sd);
 
 
@@ -107,7 +106,6 @@ Parameters:
 
 Example:
 
-    GaussianDiff(src1,src2);
     GaussianDiff(src1,src2,sd);
 
 
@@ -164,4 +162,3 @@ Parameters:
 Example:
 
     float mssim = MSSIM(src1,src2);
-    float mssim = MSSIM(src1,src2,hvsSize);
