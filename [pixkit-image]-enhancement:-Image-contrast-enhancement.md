@@ -15,7 +15,7 @@ Parameters:
 
 Example:
 
-    MSRCR1997(input,output);
+    MSRCR1997(src,dst);
 
 
 
