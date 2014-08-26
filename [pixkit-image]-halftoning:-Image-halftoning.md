@@ -1,3 +1,66 @@
+### [dotdiffusion] Knuth1987
+Halftone image with the following dot diffusion technique:<br>
+**[Reference]** _D. E. Knuth, “Digital halftones by dot diffusion,” ACM Trans. Graph., 6(4), Oct. 1987._
+
+**C++:** bool **Knuth1987**(const cv::Mat &**src**, cv::Mat &**dst**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+
+Example:
+
+    Knuth1987(src,dst);
+
+
+### [dotdiffusion] MeseVaidyanathan2000
+Halftone image with the following dot diffusion technique:<br>
+**[Reference]** _M. Mese and P. P. Vaidyanathan, “Optimized halftoning using dot diffusion and methods for inverse halftoning,” IEEE Trans. Image Processing, 9(4), pp. 691-709, Apr. 2000._
+
+**C++:** bool **MeseVaidyanathan2000**(const cv::Mat &**src**, cv::Mat &**dst**, int **ClassMatrixSize** = 8)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **ClassMatrixSize** - Size of class matrix (CM). Allow only 8 and 16 these two sizes. 
+
+Example:
+
+    MeseVaidyanathan2000(src,dst,8);
+
+
+### [dotdiffusion] LippensPhilips2007
+Halftone image with green noise dot diffusion pattern.<br>
+**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE/IS&T - The International Society for Optical Engineering, vol. 6497, no. 64970V, 2007._<br>
+**[Additional setting]** hysteresis=0. is proposed by paper which is set in function 
+
+**C++:** bool **LippensPhilips2007**(const cv::Mat &**src**, cv::Mat &**dst**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+
+Example:
+
+    LippensPhilips2007(src,dst);
+
+
+### [dotdiffusion] GuoLiu2009
+Halftone image with the following dot diffusion technique:<br>
+**[Reference]** _J. M. Guo and Y. F. Liu, "Improved dot diffusion by diffused matrix and class matrix co-optimization," IEEE Trans. Image Processing, vol. 18, no. 8, pp. 1804-1816, 2009._
+
+**C++:** bool **GuoLiu2009**(const cv::Mat &**src**, cv::Mat &**dst**,const int **ClassMatrixSize**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **ClassMatrixSize** - Size of class matrix (CM). Allow only 8 and 16 these two sizes. 
+
+Example:
+
+    GuoLiu2009(src,dst,8);
+
+
 ### [dotdiffusion] NADD2013
 Halftone image with the following dot diffusion technique:<br>
 **[Reference]** _Yun-Fu Liu and Jing-Ming Guo, "New class tiling design for dot-diffused halftoning," IEEE Trans. Image Processing, vol. 22, no. 3, pp. 1199-1208, March 2013._
@@ -24,36 +87,6 @@ Example:
     CNADDCT ct;
     ct.generation();
     NADD2013(src,dst,ct);
-
-### [dotdiffusion] GuoLiu2009
-Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _J. M. Guo and Y. F. Liu, "Improved dot diffusion by diffused matrix and class matrix co-optimization," IEEE Trans. Image Processing, vol. 18, no. 8, pp. 1804-1816, 2009._
-
-**C++:** bool **GuoLiu2009**(const cv::Mat &**src**, cv::Mat &**dst**,const int **ClassMatrixSize**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **ClassMatrixSize** - Size of class matrix (CM). Allow only 8 and 16 these two sizes. 
-
-Example:
-
-    GuoLiu2009(src,dst,8);
-
-### [dotdiffusion] LippensPhilips2007
-Halftone image with green noise dot diffusion pattern.<br>
-**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE/IS&T - The International Society for Optical Engineering, vol. 6497, no. 64970V, 2007._<br>
-**[Additional setting]** hysteresis=0. is proposed by paper which is set in function 
-
-**C++:** bool **LippensPhilips2007**(const cv::Mat &**src**, cv::Mat &**dst**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-
-Example:
-
-    LippensPhilips2007(src,dst);
 
 
 ### [errordiffusion] FloydSteinberg1975
