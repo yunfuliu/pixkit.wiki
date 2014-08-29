@@ -19,6 +19,29 @@ Example:
 
     DDBTC2014(src,dst,8);
 
+
+### DBSBTC2011
+Compress image by block truncation coding (BTC) method.
+
+**[nickname]** Direct binary search block truncation coding (DBSBTC)
+
+**[Reference]** _J. M. Guo and C. C. Su, "Improved Block Truncation Coding Using Extreme Mean Value Scaling and Block-Based High Speed Direct Binary Search",  IEEE Signal Processing Letters,  vol. 18,  no. 11,  pp.694-697, Nov. 2011._
+ 
+**C++:** bool DBSBTC2011(const cv::Mat &**src**,cv::Mat &**dst**,int **blockSize**=8);
+
+Parameters: 
+* **src** - Input data.
+* **dst** - Output data.
+* **blockSize** - Block size. Only size of 8 or 16 is available.
+
+Return Value:
+* **bool** - If the function is complete correctly, it will return true. 
+
+Example:
+
+    DBSBTC2014(src,dst,8);
+
+
 ### ODBTC
 Compress image by block truncation coding (BTC) method.
 
