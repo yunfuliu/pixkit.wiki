@@ -1,0 +1,203 @@
+### EME
+Usually used to estimate contrast of an image, and it can evaluate naturalness and uniform lighting.
+ 
+**[nickname]** measure of enhancement (EME) or measure of improvement
+
+**[Reference]** _original: S. S. Agaian, K. Panetta, and A. M. Grigoryan, "A new measure of image enhancement," in Proc. Intl. Conf. Signal Processing Communication, 2000.
+		another representation (this is the one used in this implementation): S. S. Agaian, B. Silver, and K. A. Panetta, "Transform coefficient histogram-based image enhancement algorithms using contrast entropy," TIP, 2007._
+
+**C++:** float EME(const cv::Mat &**src**,const cv::Size **nBlocks**,const short **mode**=1)
+
+Parameters:
+* **src** - The source image.
+* **nBlocks** - Number of blocks at either x or y axis; this size should be odd since this is just like a filter as defined in the paper.
+* **mode** - 1: standard mode: use the local max and min to evaluate the eme; 2: ab mode: use BTC's a and b to represent a block's contrast
+
+Example:
+
+    float eme = EME(src,cv::Size(3,3),1);
+
+
+
+### TEN
+It is able to describe whether some artificial texture appear or not.
+
+**[nickname]** TEN
+
+**[Reference]** _L. Jiao, Z. Sun, and A. Sha, "Improvement of image contrast with local adaptation," in Proc. Intl. Conf. Multimedia and Informatin Technology, 2010._
+(this paper used this TEN in their paper, and the original one is published in 1970 as in their reference list)
+
+**C++:** float TEN(const cv::Mat &**src**)
+
+Parameters:
+* **src** - The source image.
+
+Example:
+
+    float ten = TEN(src);
+
+
+
+### AMBE
+Used to estimate the difference between two images (!!!the lower the better).
+
+**[nickname]** absolute mean brightness error (AMBE)
+
+**[Reference]** _N. Phanthuna, F. Cheevasuvit, and S. Chitwong, "Contrast enhancement for minimum mean brightness error from histogram partitioning," ASPRS Conf. 2009._
+
+**C++:** float AMBE(const cv::Mat &**src1**,const cv::Mat &**src2**)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+
+Example:
+
+    float ambe = AMBE(src1,src2);
+
+
+### CII
+An index of evaluating contrast improvement
+
+**[Abbr]** contrast improvement index (CII).
+
+**[Reference]** _G. Raju and M. S. Nair, "A fast and efficient color image enhancement method based on fuzzy-logic and histogram," International Journal of Electronics and Communications, vol. 68, pp. 237-243, 2014._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
+ 
+**C++:** bool qualityassessment::**CII**(const cv::Mat &**src1**,const cv::Mat &**src2**)
+
+Parameters: 
+* **src1** - The source image 1.
+* **dst2** - The source image 2.
+
+Example:
+
+    qualityassessment::CII(src1,src2);
+
+
+### SNS
+Evaluate speckle noise strength. Range is from 0% to 100%.
+
+**[Abbr]** speckle noise strength (SNS).
+
+**[Reference]** _H. Ibrahim and S. C. Hoo, "Local contrast enhancement utilizing bidirectional switching equalization of separated and clipped subhistograms," Mathematical Problems in Engineering, 2014._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
+ 
+**C++:** bool qualityassessment::**SNS**(const cv::Mat &**src1b**,int **ksize**=25)
+
+Parameters: 
+* **src1b** - The source image of CV_8UC1.
+* **ksize** - The used size of median filter. The default value is 25 as suggested in reference.
+
+Example:
+
+    qualityassessment::SNS(src1b);
+
+
+### PSNR
+Calculate image similarity by psnr. 
+
+**[nickname]** PSNR
+
+**C++:** float PSNR(const cv::Mat &**src1**,const cv::Mat &**src2**)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+
+Example:
+
+    float psnr = PSNR(src1,src2);
+
+
+### HPSNR
+Calculate image similarity by human vision system psnr. 
+
+**[nickname]** HPSNR
+
+**C++:** float HPSNR(const cv::Mat &**src1**,const cv::Mat &**src2**,double **sd**=1.)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+* **sd** - The value of standard deviation for corresponding HVS filter.(default value = 1.0)
+
+Example:
+
+    float hpsnr = HPSNR(src1,src2,sd);
+
+
+### GaussianDiff
+Display the difference of two Gaussian blurred images.
+
+**[nickname]** GaussianDiff
+
+**[Reference]** _C. Schmaltz, P. Gwosdek, A. Bruhn, and J. Weickert, “Electrostatic halftoning,” Computer Graphics Forum, vol. 29, no. 8, pp. 2313-2327, 2010._
+
+**C++:** bool GaussianDiff(cv::InputArray &**_src1**,cv::InputArray &**_src2**,double **sd**=1.)
+
+Parameters:
+* **_src1** - The source 1 inputArray.
+* **_src2** - The source 2 inputArray.
+* **sd** - The value of standard deviation for Gaussian filter.(default value = 1.0)
+
+Example:
+
+    GaussianDiff(src1,src2,sd);
+
+
+### spectralAnalysis_Bartlett
+Get averaged power spectrum density by DFT.
+
+**[nickname]** spectralAnalysis_Bartlett
+
+**[Reference]** _M. S. Bartlett, "The spectral analysis of two-dimensional point processes," Biometrika, Dec. 1964._
+
+**C++:** bool spectralAnalysis_Bartlett(cv::InputArray &_src,cv::OutputArray &_dst)
+
+Parameters:
+* **_src** - The source inputArray, and it should be generated from a constant grayscale with size of 256x(256x10).
+* **_dst** - The destination inputArray, and it should be 256x256.
+
+Example:
+
+    spectralAnalysis_Bartlett(_src,_dst);
+
+
+### SSIM
+Structural Similarity Image Quality Assessment for grayscale images.
+
+**[nickname]** SSIM
+
+**[Reference]** _Zhou Wang, Eero P. Simoncelli1 and Alan C. Bovik, "Multi-scale Structural Similarity for Image Quality Assessment," in Proc. IEEE Asilomar Conf. Singals, Syst., Comput., Pacific Grove, CA, vol. 2, pp.1398-1402, Nov 2003._
+
+**C++:** float SSIM(const cv::Mat &**src1**, const cv::Mat &**src2**)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+
+Example:
+
+    float ssim = SSIM(src1,src2);
+
+
+###MSSIM
+Structural Similarity Image Quality Assessment with HVS filter for grayscale images.
+
+**[nickname]** MSSIM
+
+**[Reference]** _Zhou Wang, Eero P. Simoncelli1 and Alan C. Bovik, "Multi-scale Structural Similarity for Image Quality Assessment," in Proc. IEEE Asilomar Conf. Singals, Syst., Comput., Pacific Grove, CA, vol. 2, pp.1398-1402, Nov 2003._
+
+**C++:** float MSSIM(const cv::Mat &**src1**, const cv::Mat &**src2**, int **HVSsize**=11)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+* **HVSsize** - The value of HVS filter size.(default value = 11)
+
+Example:
+
+    float mssim = MSSIM(src1,src2);
