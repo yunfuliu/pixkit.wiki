@@ -314,7 +314,8 @@ Local contrast enhancement.
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **Nscale** - Number of scale(between 1~3)
+* **Nscale** - Number of scale(between 1~3).
+
 Example:
 
     MSRCR1997(src,dst,3);
