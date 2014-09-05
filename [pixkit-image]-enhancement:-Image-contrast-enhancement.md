@@ -309,15 +309,15 @@ Local contrast enhancement.
 
 **[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
 
-**C++:** bool **MSRCR1997**(const cv::Mat &**src**,cv::Mat &**dst**);
+**C++:** bool **MSRCR1997**(const cv::Mat &**src**,cv::Mat &**dst**,int Nscale);
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-
+* **Nscale** - Number of scale 
 Example:
 
-    MSRCR1997(src,dst);
+    MSRCR1997(src,dst,3);
 
 
 ### [global] GlobalHistogramEqualization1992
