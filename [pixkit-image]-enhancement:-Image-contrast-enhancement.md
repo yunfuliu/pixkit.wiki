@@ -5,11 +5,11 @@ Global contrast enhancement. It supports color enhancement.
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
-**C++:** bool enhancement::global::**RajuNair2014**(const cv::Mat &**src1b**,cv::Mat &**dst1b**)
+**C++:** bool enhancement::global::**RajuNair2014**(const cv::Mat &**src**,cv::Mat &**dst**)
 
 Parameters: 
-* **src1b** - The source image.
-* **dst1b** - The destination image.
+* **src** - The source image. It could be CV_8UC1 or CV_8UC3.
+* **dst** - The destination image. Its type will be same to that of the **src**.
 
 Example:
 
