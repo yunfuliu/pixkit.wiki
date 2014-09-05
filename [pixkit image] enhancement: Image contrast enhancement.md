@@ -1,3 +1,24 @@
+### [local] LCE_BSESCS2014
+A regional histogram-based contrast enhancement method. 
+
+**[Abbr]** local contrast enhancement utilizing bidirectional switching equalization of separated and clipped subhistograms (LCE-BSESCS).
+
+**[Reference]** _H. Ibrahim and S. C. Hoo, "Local contrast enhancement utilizing bidirectional switching equalization of separated and clipped subhistograms," Mathematical Problems in Engineering, 2014._
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
+ 
+**C++:** bool enhancement::local::**LCE_BSESCS2014**(const cv::Mat &**src**,cv::Mat &**dst**,cv::Size **blockSize**)
+
+Parameters: 
+* **src** - The source image. Could be CV_8UC1 and CV_8UC3.
+* **dst** - The destination image. The type will be same to that of the **src**.
+* **blocksize** - Size of contextual region. Size should be odd value (unit: number of pixels).
+
+Example:
+
+    enhancement::local::LCE_BSESCS2014(src,dst,cv::Size(33,33));
+
+
 ### [global] RajuNair2014
 Global contrast enhancement. It supports color enhancement. 
 
