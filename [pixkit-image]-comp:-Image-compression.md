@@ -86,6 +86,26 @@ Example:
 
     EDBTC(src,dst,8,EDBTC_TYPE_Floyd);
 
+
+### YangTsai1998
+A color image compression technique. 
+
+**[Reference]** _C.-K. Yang and W.-H. Tsai, "Color image compression using quantization, thresholding, and edge detection techniques all based on the moment-preserving principle," Pattern Recognition Letters, vol. 19, pp. 205-215, 1998._
+
+**[Developer]** Hong-Xuan Hung (s50199@kimo.com)
+ 
+**C++:** bool comp::**YangTsai1998**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **K**=256)
+
+Parameters: 
+* **src3b** - The source image. It should be in CV_8UC3.
+* **dst3b** - The destination image. It will be the same type of **src3b**.
+* **K** - The number of color used to represent entire image. For instance, if K=1, entire image will be represented only one color.
+
+Example:
+
+    comp::YangTsai1998(src,dst);
+
+
 ### BTC
 Compress image by block truncation coding (BTC) method.
 
