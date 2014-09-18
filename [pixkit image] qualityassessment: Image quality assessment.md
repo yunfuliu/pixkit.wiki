@@ -187,7 +187,27 @@ Example:
 ###MSSIM
 Structural Similarity Image Quality Assessment with HVS filter for grayscale images.
 
-**[nickname]** MSSIM
+**[nickname]** Mean SSIM
+
+**[Reference]** _Zhou Wang, Eero P. Simoncelli1 and Alan C. Bovik, "Multi-scale Structural Similarity for Image Quality Assessment," in Proc. IEEE Asilomar Conf. Singals, Syst., Comput., Pacific Grove, CA, vol. 2, pp.1398-1402, Nov 2003._
+
+**C++:** float MSSIM(const cv::Mat &**src1**, const cv::Mat &**src2**, int **HVSsize**=11, double* **lu_co_st**=NULL)
+
+Parameters:
+* **src1** - The source 1 image.
+* **src2** - The source 2 image.
+* **HVSsize** - The value of HVS filter size.(default value = 11)
+* **lu_co_st** - The parameter only uesd in MS_SSIM. Record the vaiue of MSSIM parameters: luminance, contrast and structure.(default value = NULL)
+
+Example:
+
+    float mssim = MSSIM(src1,src2);
+
+
+###MS_SSIM
+Structural Similarity Image Quality Assessment with HVS filter for grayscale images.
+
+**[nickname]** Multi-scale SSIM
 
 **[Reference]** _Zhou Wang, Eero P. Simoncelli1 and Alan C. Bovik, "Multi-scale Structural Similarity for Image Quality Assessment," in Proc. IEEE Asilomar Conf. Singals, Syst., Comput., Pacific Grove, CA, vol. 2, pp.1398-1402, Nov 2003._
 
@@ -200,4 +220,4 @@ Parameters:
 
 Example:
 
-    float mssim = MSSIM(src1,src2);
+    float ms_ssim = MS_SSIM(src1,src2);
