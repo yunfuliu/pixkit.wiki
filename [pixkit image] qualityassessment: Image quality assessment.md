@@ -211,7 +211,7 @@ Structural Similarity Image Quality Assessment with HVS filter for grayscale ima
 
 **[Reference]** _Zhou Wang, Eero P. Simoncelli1 and Alan C. Bovik, "Multi-scale Structural Similarity for Image Quality Assessment," in Proc. IEEE Asilomar Conf. Singals, Syst., Comput., Pacific Grove, CA, vol. 2, pp.1398-1402, Nov 2003._
 
-**C++:** float MSSIM(const cv::Mat &**src1**, const cv::Mat &**src2**, int **HVSsize**=11)
+**C++:** float MS_SSIM(const cv::Mat &**src1**, const cv::Mat &**src2**, int **HVSsize**=11)
 
 Parameters:
 * **src1** - The source 1 image.
