@@ -5,13 +5,13 @@ Label connected-components with two passes.
 
 **[Developer]** Cheng-Hsin Chang (b9707137@gmail.com)
  
-**C++:** bool labeling::**twoPass**(const cv::Mat &**src**,cv::Mat &**dst**,const int **offset**)
+**C++:** bool labeling::**twoPass**(const cv::Mat &**src**,cv::Mat &**dst**,const int **offset**=1)
 
 Parameters: 
-* **src** - The source image. The type should be CV_8UC1.
-* **dst** - The destination image with type CV_32SC1. In this output, the value of the labelled components start at **offset**; otherwise, 0 will be assigned.  
-* **offset** - The beginning value for the labelled components. For instance, the first component will be **offset**, and the next one should be **offset**+1.
+* **src** - The source image with CV_8UC1 format. Notably, this input image treats white color (w/ value 255) as components, and black color (w/ value 0) as background. Thus normally, input image is also a binary image, and this function will color each component with a same value.  
+* **dst** - The destination image with CV_32SC1 format. In this output image, the first labelled component will be filled with the value at **offset**; otherwise, 1 will be assigned as default.  
+* **offset** - The value for the first labelled components, and the Nth component will be filled with **offset**+N as its value. Value 1 is set as its default for the first component.
 
 Example:
 
-    twoPass(src,dst,100);
+    pixkit::labeling::twoPass(src,dst,100);
