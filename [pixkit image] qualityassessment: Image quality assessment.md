@@ -158,8 +158,8 @@ Get averaged power spectrum density by DFT.
 **C++:** bool spectralAnalysis_Bartlett(cv::InputArray &_src,cv::OutputArray &_dst)
 
 Parameters:
-* **_src** - The source inputArray, and it should be generated from a constant grayscale with size of 256x(256x10).
-* **_dst** - The destination inputArray, and it should be 256x256.
+* **_src** - The source inputArray, and its height should be 10x of its width.
+* **_dst** - The destination inputArray, and its size should be _src's width*width, a square image.
 
 Example:
 
