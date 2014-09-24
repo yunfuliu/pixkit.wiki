@@ -1,3 +1,23 @@
+### [ungrouped] ElectrostaticHalftoning2010
+Halftone image with the following technique:<br>
+**[Reference]** _SCHMALTZ, C., GWOSDEK, P., BRUHN, A., AND WEICKERT, J. "Electrostatic halftoning," Computer Graphics Forum, vol. 29, no. 8, pp. 2313–2327, 2010._
+
+**C:** bool **ElectrostaticHalftoning**(const cv::Mat &**src**, cv::Mat &**dst**, int **InitialCharge**, int **Iterations**, int **GridForce**, int **Shake**, int **Debug**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **InitialCharge** -  specifies how the points are to be initialized: 0. Random distribution and 1. using EH's method.
+* **Iterations** - the maximum number of iterations.
+* **GridForce** - specifies whether to use 'GridForce', Y/N=1/0.
+* **Shake** - specifies whether to use 'Shake', Y/N=1/0.
+* **Debug** - There are three types can be selected: 0. only output the destination image, 1. the result will be output to "output.bmp" each iteration and 2. the result will be output to Folder named "output", No. 0 is the initial image, and No. 1~Iterations are the result of each iteration. 
+
+Example:
+
+    ElectrostaticHalftoning(src,dst,1,200,1,0,0);
+
+
 ### [dotdiffusion] Knuth1987
 Halftone image with the following dot diffusion technique:<br>
 **[Reference]** _D. E. Knuth, “Digital halftones by dot diffusion,” ACM Trans. Graph., 6(4), Oct. 1987._
