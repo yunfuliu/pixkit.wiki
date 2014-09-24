@@ -1,8 +1,11 @@
-### [ungrouped] ElectrostaticHalftoning2010
-Halftone image with the following technique:<br>
-**[Reference]** _SCHMALTZ, C., GWOSDEK, P., BRUHN, A., AND WEICKERT, J. "Electrostatic halftoning," Computer Graphics Forum, vol. 29, no. 8, pp. 2313–2327, 2010._
+### [iterative] ElectrostaticHalftoning2010
+Generate halftone image with following technique. Notably, it takes a heavy complexity.
 
-**C:** bool **ElectrostaticHalftoning**(const cv::Mat &**src**, cv::Mat &**dst**, int **InitialCharge**, int **Iterations**, int **GridForce**, int **Shake**, int **Debug**)
+**[Reference]** _SCHMALTZ, C., GWOSDEK, P., BRUHN, A., AND WEICKERT, J. "Electrostatic halftoning," Computer Graphics Forum, vol. 29, no. 8, pp. 2313–2327, 2010._  
+
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
+
+**C:** bool iterative::**ElectrostaticHalftoning2010**(const cv::Mat &**src**, cv::Mat &**dst**, int **InitialCharge**, int **Iterations**, int **GridForce**, int **Shake**, int **Debug**)
 
 Parameters:
 * **src** - The source image.
@@ -15,7 +18,7 @@ Parameters:
 
 Example:
 
-    ElectrostaticHalftoning(src,dst,1,200,1,0,0);
+    iterative::ElectrostaticHalftoning2010(src,dst,1,200,1,0,0);
 
 
 ### [dotdiffusion] Knuth1987
@@ -235,14 +238,14 @@ Example:
     KackerAllebach1998(src,dst);
 
 
-### [directbinarysearch] LiebermanAllebach1997
+### [iterative] LiebermanAllebach1997
 This is a way of generating DBS halftone image with high efficiency comparing with convention method. 
 
 **[Reference]** _D. J. Lieberman and J. P. Allebach, "Efficient Model Based Halftoning Using Direct Binary Search," IEEE International Conference on Image Processing, vol. 1, pp. 775-778, Oct. 1997._
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
-**C++:** bool directbinarysearch::**LiebermanAllebach1997**(const cv::Mat &**src1b**, cv::Mat &**dst1b**,double * **coeData**=NULL,int **FilterSize**=7);
+**C++:** bool iterative::**LiebermanAllebach1997**(const cv::Mat &**src1b**, cv::Mat &**dst1b**,double * **coeData**=NULL,int **FilterSize**=7);
 
 Parameters: 
 * **src1b** - The source image, and it should be CV_8UC1.
@@ -252,4 +255,4 @@ Parameters:
 
 Example:
 
-    directbinarysearch::LiebermanAllebach1997(src,dst);
+    iterative::LiebermanAllebach1997(src,dst);
