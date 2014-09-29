@@ -245,14 +245,20 @@ This is a way of generating DBS halftone image with high efficiency comparing wi
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
-**C++:** bool iterative::**LiebermanAllebach1997**(const cv::Mat &**src1b**, cv::Mat &**dst1b**,double * **coeData**=NULL,int **FilterSize**=7);
+**C++:** bool iterative::**LiebermanAllebach1997**(const cv::Mat &**src1b**, cv::Mat &**dst1b**,double * **coeData**=NULL,int **FilterSize**=7,bool **cppmode**=false);
 
 Parameters: 
 * **src1b** - The source image, and it should be CV_8UC1.
 * **dst1b** - The destination image, and it will be CV_8UC1.
 * **coeData** - If a customized filter is needed, user could input this and define its size with the following parameter. 
 * **FilterSize** - Customized filter size.
+* **cppmode** - Used to define that whether the **coeData** is the c_pp or the psf defined in paper. If it's cpp, **cppmode**=true; **cppmode**=false when **coeData** is psf. 
 
 Example:
 
+    // with predefined filter in function.
     iterative::LiebermanAllebach1997(src,dst);
+    // or, with customized coe as HVS model.
+    iterative::LiebermanAllebach1997(src,dst,coe,FilterSize);
+    // or, indicates that the coe is cpp not psf.
+    iterative::LiebermanAllebach1997(src,dst,coe,FilterSize,true);
