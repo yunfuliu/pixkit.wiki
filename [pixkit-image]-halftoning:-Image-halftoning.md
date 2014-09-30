@@ -95,6 +95,24 @@ Example:
 
     ZhouFang2003(src,dst);
 
+
+-
+### [iterative] dualmetricDBS2002
+Generate halftone image with two metrices.<br>
+**[Reference]** _S. H. Kim and J. P. Allebach, "Impact of HVS models on model-based halftoning," IEEE Trans. Image Processing, vol. 11, no. 3, March 2002._<br>
+
+**[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
+
+**C++:** bool iterative::**dualmetricDBS2002**(const cv::Mat &**src**, cv::Mat &**dst**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+
+Example:
+
+    iterative::dualmetricDBS2002(src,dst);
+
 -
 ### [errordiffusion] Ostromoukhov2001
 Halftone image with error diffusion technique.<br>
