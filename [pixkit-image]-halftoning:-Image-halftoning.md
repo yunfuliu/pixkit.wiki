@@ -1,89 +1,3 @@
-### [iterative] ElectrostaticHalftoning2010
-Generate halftone image with following technique. Notably, it takes a heavy complexity.
-
-**[Reference]** _SCHMALTZ, C., GWOSDEK, P., BRUHN, A., AND WEICKERT, J. "Electrostatic halftoning," Computer Graphics Forum, vol. 29, no. 8, pp. 2313–2327, 2010._  
-
-**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
-
-**C:** bool iterative::**ElectrostaticHalftoning2010**(const cv::Mat &**src**, cv::Mat &**dst**, int **InitialCharge**, int **Iterations**, int **GridForce**, int **Shake**, int **Debug**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **InitialCharge** -  specifies how the points are to be initialized: 0. Random distribution and 1. using EH's method.
-* **Iterations** - the maximum number of iterations.
-* **GridForce** - specifies whether to use 'GridForce', Y/N=1/0.
-* **Shake** - specifies whether to use 'Shake', Y/N=1/0.
-* **Debug** - There are three types can be selected: 0. only output the destination image, 1. the result will be output to "output.bmp" each iteration and 2. the result will be output to Folder named "output", No. 0 is the initial image, and No. 1~Iterations are the result of each iteration. 
-
-Example:
-
-    iterative::ElectrostaticHalftoning2010(src,dst,1,200,1,0,0);
-
-
-### [dotdiffusion] Knuth1987
-Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _D. E. Knuth, “Digital halftones by dot diffusion,” ACM Trans. Graph., 6(4), Oct. 1987._
-
-**C++:** bool **Knuth1987**(const cv::Mat &**src**, cv::Mat &**dst**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-
-Example:
-
-    Knuth1987(src,dst);
-
-
-### [dotdiffusion] MeseVaidyanathan2000
-Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _M. Mese and P. P. Vaidyanathan, “Optimized halftoning using dot diffusion and methods for inverse halftoning,” IEEE Trans. Image Processing, 9(4), pp. 691-709, Apr. 2000._
-
-**C++:** bool **MeseVaidyanathan2000**(const cv::Mat &**src**, cv::Mat &**dst**, int **ClassMatrixSize** = 8)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **ClassMatrixSize** - Size of class matrix (CM). Allow only 8 and 16 these two sizes. 
-
-Example:
-
-    MeseVaidyanathan2000(src,dst,8);
-
-
-### [dotdiffusion] LippensPhilips2007
-Halftone image with green noise dot diffusion pattern.<br>
-**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE/IS&T - The International Society for Optical Engineering, vol. 6497, no. 64970V, 2007._<br>
-**[Additional setting]** hysteresis=0. is proposed by paper which is set in function 
-
-**C++:** bool **LippensPhilips2007**(const cv::Mat &**src**, cv::Mat &**dst**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-
-Example:
-
-    LippensPhilips2007(src,dst);
-
-
-### [dotdiffusion] GuoLiu2009
-Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _J. M. Guo and Y. F. Liu, "Improved dot diffusion by diffused matrix and class matrix co-optimization," IEEE Trans. Image Processing, vol. 18, no. 8, pp. 1804-1816, 2009._
-
-**C++:** bool **GuoLiu2009**(const cv::Mat &**src**, cv::Mat &**dst**,const int **ClassMatrixSize**)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **ClassMatrixSize** - Size of class matrix (CM). Allow only 8 and 16 these two sizes. 
-
-Example:
-
-    GuoLiu2009(src,dst,8);
-
-
 ### [dotdiffusion] NADD2013
 Halftone image with the following dot diffusion technique:<br>
 **[Reference]** _Yun-Fu Liu and Jing-Ming Guo, "New class tiling design for dot-diffused halftoning," IEEE Trans. Image Processing, vol. 22, no. 3, pp. 1199-1208, March 2013._
@@ -111,76 +25,52 @@ Example:
     ct.generation();
     NADD2013(src,dst,ct);
 
+-
+### [iterative] ElectrostaticHalftoning2010
+Generate halftone image with following technique. Notably, it takes a heavy complexity.
 
-### [errordiffusion] FloydSteinberg1975
-Halftone image with error diffusion technique.<br>
-**[Reference]** _R. W. Floyd and L. Steinberg, “An adaptive algorithm for spatial gray scale,” in proc. SID 75 Digest. Society for information Display, pp. 36-37, 1975._
+**[Reference]** _SCHMALTZ, C., GWOSDEK, P., BRUHN, A., AND WEICKERT, J. "Electrostatic halftoning," Computer Graphics Forum, vol. 29, no. 8, pp. 2313–2327, 2010._  
 
-**C++:** bool **FloydSteinberg1975**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE **scan_type** = Raster)
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
 
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **ScanOrder_TYPE** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
-
-Example:
-
-    FloydSteinberg1975(src,dst,Raster);
-
-
-### [errordiffusion] Jarvis1976
-Halftone image with error diffusion technique.<br>
-**[Reference]** _J. F. Jarvis, C. N. Judice, and W. H. Ninke, “A survey of techniques for the display of continuous-tone pictures on bilevel displays,” Comp. Graph. Image Proc., 5(1), pp. 13-40, 1976._
-
-**C++:** bool **Jarvis1976**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
+**C:** bool iterative::**ElectrostaticHalftoning2010**(const cv::Mat &**src**, cv::Mat &**dst**, int **InitialCharge**, int **Iterations**, int **GridForce**, int **Shake**, int **Debug**)
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+* **InitialCharge** -  specifies how the points are to be initialized: 0. Random distribution and 1. using EH's method.
+* **Iterations** - the maximum number of iterations.
+* **GridForce** - specifies whether to use 'GridForce', Y/N=1/0.
+* **Shake** - specifies whether to use 'Shake', Y/N=1/0.
+* **Debug** - There are three types can be selected: 0. only output the destination image, 1. the result will be output to "output.bmp" each iteration and 2. the result will be output to Folder named "output", No. 0 is the initial image, and No. 1~Iterations are the result of each iteration. 
 
 Example:
 
-    Jarvis1976(src,dst,Raster);
+    iterative::ElectrostaticHalftoning2010(src,dst,1,200,1,0,0);
 
+-
+### [dotdiffusion] GuoLiu2009
+Halftone image with the following dot diffusion technique:<br>
+**[Reference]** _J. M. Guo and Y. F. Liu, "Improved dot diffusion by diffused matrix and class matrix co-optimization," IEEE Trans. Image Processing, vol. 18, no. 8, pp. 1804-1816, 2009._
 
-### [errordiffusion] Stucki1981
-Halftone image with error diffusion technique.<br>
-**[Reference]** _P. Stucki, “MECCA-A multiple-error correcting computation algorithm for bilevel image hardcopy reproduction,” Res. Rep. RZ1060, IBM Res. Lab., Zurich, Switzerland, 1981._
-
-**C++:** bool **Stucki1981**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
+**C++:** bool **GuoLiu2009**(const cv::Mat &**src**, cv::Mat &**dst**,const int **ClassMatrixSize**)
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+* **ClassMatrixSize** - Size of class matrix (CM). Allow only 8 and 16 these two sizes. 
 
 Example:
 
-    Stucki1981(src,dst,Raster);
+    GuoLiu2009(src,dst,8);
 
+-
+### [dotdiffusion] LippensPhilips2007
+Halftone image with green noise dot diffusion pattern.<br>
+**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE/IS&T - The International Society for Optical Engineering, vol. 6497, no. 64970V, 2007._<br>
+**[Additional setting]** hysteresis=0. is proposed by paper which is set in function 
 
-### [errordiffusion] ShiauFan1996
-Halftone image with error diffusion technique.<br>
-**[Reference]** _J. N. Shiau and Z. Fan, “A set of easily implementable coefficients in error diffusion with reduced worm artifacts,” SPIE, 2658: 222-225, 1996.._
-
-**C++:** bool **ShiauFan1996**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
-
-Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
-* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
-
-Example:
-
-    ShiauFan1996(src,dst,Raster);
-
-
-### [errordiffusion] Ostromoukhov2001
-Halftone image with error diffusion technique.<br>
-**[Reference]** _V. Ostromoukhov, "A simple and efficient error diffusion algorithm," in proc. Of SIGGRAPH, 2001._
-
-**C++:** bool **Ostromoukhov2001**(const cv::Mat &**src**, cv::Mat &**dst**)
+**C++:** bool **LippensPhilips2007**(const cv::Mat &**src**, cv::Mat &**dst**)
 
 Parameters:
 * **src** - The source image.
@@ -188,9 +78,9 @@ Parameters:
 
 Example:
 
-    Ostromoukhov2001(src,dst);
+    LippensPhilips2007(src,dst);
 
-
+-
 ### [errordiffusion] ZhouFang2003
 Halftone image with error diffusion technique.<br>
 **[Reference]** _B. Zhou and X. Fang, "Improving mid-tone quality of variable coefficient error diffusion using threshold modulation," ACM Trans. on Graphics, 2003._
@@ -205,23 +95,38 @@ Example:
 
     ZhouFang2003(src,dst);
 
+-
+### [errordiffusion] Ostromoukhov2001
+Halftone image with error diffusion technique.<br>
+**[Reference]** _V. Ostromoukhov, "A simple and efficient error diffusion algorithm," in proc. Of SIGGRAPH, 2001._
 
-### [ordereddithering] Ulichney1987
-Halftone image with ordered dithering technique.<br>
-**[Reference]** _R. Ulichney, Digital halftoning, Cambridge, MA: MIT Press, 1987._
-
-**C++:** bool **Ulichney1987**(const cv::Mat &**src**, cv::Mat &**dst**, DitherArray_TYPE **odtype** = DispersedDot)
+**C++:** bool **Ostromoukhov2001**(const cv::Mat &**src**, cv::Mat &**dst**)
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **odtype** -  There are two types can be selected: 1. DispersedDot, 2. ClusteredDotand, to change the dithering array.(default value = DispersedDot)
 
 Example:
 
-    Ulichney1987(src,dst,Raster);
+    Ostromoukhov2001(src,dst);
 
+-
+### [dotdiffusion] MeseVaidyanathan2000
+Halftone image with the following dot diffusion technique:<br>
+**[Reference]** _M. Mese and P. P. Vaidyanathan, “Optimized halftoning using dot diffusion and methods for inverse halftoning,” IEEE Trans. Image Processing, 9(4), pp. 691-709, Apr. 2000._
 
+**C++:** bool **MeseVaidyanathan2000**(const cv::Mat &**src**, cv::Mat &**dst**, int **ClassMatrixSize** = 8)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **ClassMatrixSize** - Size of class matrix (CM). Allow only 8 and 16 these two sizes. 
+
+Example:
+
+    MeseVaidyanathan2000(src,dst,8);
+
+-
 ### [ordereddithering] KackerAllebach1998
 Halftone image with ordered dithering technique.<br>
 **[Reference]** _D. Kacker and J. P. Allebach, "Aperiodic micro screen design using DBS and training," in Proc. SPIE - The International Society for Optical Engineering, vol. 3300, pp. 386-397, 1998._<br>
@@ -237,7 +142,7 @@ Example:
 
     KackerAllebach1998(src,dst);
 
-
+-
 ### [iterative] LiebermanAllebach1997
 This is a way of generating DBS halftone image with high efficiency comparing with convention method. 
 
@@ -262,3 +167,98 @@ Example:
     iterative::LiebermanAllebach1997(src,dst,coe,FilterSize);
     // or, indicates that the coe is cpp not psf.
     iterative::LiebermanAllebach1997(src,dst,coe,FilterSize,true);
+
+-
+### [errordiffusion] ShiauFan1996
+Halftone image with error diffusion technique.<br>
+**[Reference]** _J. N. Shiau and Z. Fan, “A set of easily implementable coefficients in error diffusion with reduced worm artifacts,” SPIE, 2658: 222-225, 1996.._
+
+**C++:** bool **ShiauFan1996**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+
+Example:
+
+    ShiauFan1996(src,dst,Raster);
+
+-
+### [dotdiffusion] Knuth1987
+Halftone image with the following dot diffusion technique:<br>
+**[Reference]** _D. E. Knuth, “Digital halftones by dot diffusion,” ACM Trans. Graph., 6(4), Oct. 1987._
+
+**C++:** bool **Knuth1987**(const cv::Mat &**src**, cv::Mat &**dst**)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+
+Example:
+
+    Knuth1987(src,dst);
+
+-
+### [ordereddithering] Ulichney1987
+Halftone image with ordered dithering technique.<br>
+**[Reference]** _R. Ulichney, Digital halftoning, Cambridge, MA: MIT Press, 1987._
+
+**C++:** bool **Ulichney1987**(const cv::Mat &**src**, cv::Mat &**dst**, DitherArray_TYPE **odtype** = DispersedDot)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **odtype** -  There are two types can be selected: 1. DispersedDot, 2. ClusteredDotand, to change the dithering array.(default value = DispersedDot)
+
+Example:
+
+    Ulichney1987(src,dst,Raster);
+
+-
+### [errordiffusion] Stucki1981
+Halftone image with error diffusion technique.<br>
+**[Reference]** _P. Stucki, “MECCA-A multiple-error correcting computation algorithm for bilevel image hardcopy reproduction,” Res. Rep. RZ1060, IBM Res. Lab., Zurich, Switzerland, 1981._
+
+**C++:** bool **Stucki1981**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+
+Example:
+
+    Stucki1981(src,dst,Raster);
+
+-
+### [errordiffusion] Jarvis1976
+Halftone image with error diffusion technique.<br>
+**[Reference]** _J. F. Jarvis, C. N. Judice, and W. H. Ninke, “A survey of techniques for the display of continuous-tone pictures on bilevel displays,” Comp. Graph. Image Proc., 5(1), pp. 13-40, 1976._
+
+**C++:** bool **Jarvis1976**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **scan_type** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+
+Example:
+
+    Jarvis1976(src,dst,Raster)
+
+-
+### [errordiffusion] FloydSteinberg1975
+Halftone image with error diffusion technique.<br>
+**[Reference]** _R. W. Floyd and L. Steinberg, “An adaptive algorithm for spatial gray scale,” in proc. SID 75 Digest. Society for information Display, pp. 36-37, 1975._
+
+**C++:** bool **FloydSteinberg1975**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE **scan_type** = Raster)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image.
+* **ScanOrder_TYPE** -  There are two types can be selected: 1. Raster and 2. Serpentine, to change the processing order.(default value = Raster)
+
+Example:
+
+    FloydSteinberg1975(src,dst,Raster);
