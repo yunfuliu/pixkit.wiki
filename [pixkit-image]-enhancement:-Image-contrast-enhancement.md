@@ -61,6 +61,27 @@ Example:
     Lal2014(src,dst,cv::Size(8,8));
 
 
+### [local] WangZhengHuLi2013
+Naturalness preserved enhancement algorithm for non-uniform illumination images.
+
+**[Abbr]** Color image enhancement.
+
+**[Reference]** _S. Wang, J. Zheng, H. Hu, and B. Li, “Naturalness preserved enhancement algorithm for non-uniform illumination images,” IEEE Trans. on Image Processing, vol. 22, no. 9, pp. 3538 – 3548, 2013._
+
+**[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
+
+**C++:** bool WangZhengHuLi2013(const cv::Mat &**src**,cv::Mat &**dst**)
+
+Parameters:
+* **src** - The source image. Color image, CV_8UC3.
+* **dst** - The destination image.
+
+Example:
+
+    WangZhengHuLi2013(src,dst);
+  
+
+
 ### [local] POHE2013
 High efficient local contrast enhancement method.
 
