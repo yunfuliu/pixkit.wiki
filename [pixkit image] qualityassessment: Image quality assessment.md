@@ -113,22 +113,23 @@ Example:
 
 
 ### HPSNR
-Calculate image similarity by human vision system psnr. 
+Calculate image similarity by human vision system PSNR. In this implementation, the Gaussian kernel of size **ksize** is used.
 
-**[nickname]** HPSNR
+**[Abbr]** Human visual system PSNR (HPSNR)
 
-**C++:** float HPSNR(const cv::Mat &**src1**,const cv::Mat &**src2**,double **sd**=1.)
+**C++:** float qualityassessment::**HPSNR**(const cv::Mat &**src1**,const cv::Mat &**src2**,const int **ksize**=9)
 
 Parameters:
 * **src1** - The source 1 image.
 * **src2** - The source 2 image.
-* **sd** - The value of standard deviation for corresponding HVS filter.(default value = 1.0)
+* **ksize** - The used kernel size of the Gaussian kernel. This size should be odd. The definition of the equivalent sigma (standard deviation) please see [here](http://docs.opencv.org/modules/imgproc/doc/filtering.html?highlight=getgaussian#Mat getGaussianKernel(int ksize, double sigma, int ktype)).
 
 Example:
 
-    float hpsnr = HPSNR(src1,src2,sd);
+    Mat src1,src2;
+    float hpsnr = qualityassessment::HPSNR(src1,src2,ksize);
 
-
+-
 ### GaussianDiff
 Display the difference of two Gaussian blurred images.
 
