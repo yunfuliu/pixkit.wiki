@@ -1,6 +1,6 @@
 ### [dotdiffusion] NADD2013
 Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _Yun-Fu Liu and Jing-Ming Guo, "New class tiling design for dot-diffused halftoning," IEEE Trans. Image Processing, vol. 22, no. 3, pp. 1199-1208, March 2013._
+**[Reference]** _Y. F. Liu and J. M. Guo, "New class tiling design for dot-diffused halftoning," IEEE Trans. Image Processing, vol. 22, no. 3, pp. 1199-1208, March 2013._
 
 **C++:** class **CNADDCT**()
 
@@ -31,7 +31,7 @@ Two levels version of the direct multi-bit search (DMS) method.
 
 **[Abbr]** Direct multi-bit search (DMS)
 
-**[Reference]** _K. Chandu, M. Stanich, C. W. Wu, and B. Trager, "Direct multi-bit search (DMS) screen algorithm," IEEE ICIP, 2012._
+**[Reference]** _K. Chandu, M. Stanich, C. W. Wu, and B. Trager, "Direct multi-bit search (DMS) screen algorithm," in Proc. IEEE ICIP, pp. 817-820, 2012._
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
@@ -77,7 +77,8 @@ Example:
 -
 ### [dotdiffusion] GuoLiu2009
 Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _J. M. Guo and Y. F. Liu, "Improved dot diffusion by diffused matrix and class matrix co-optimization," IEEE Trans. Image Processing, vol. 18, no. 8, pp. 1804-1816, 2009._
+
+**[Reference]** _J. M. Guo and Y. F. Liu, "Improved dot diffusion by diffused matrix and class matrix co-optimization," IEEE Trans. Image Processing, vol. 18, no. 8, pp. 1804-1816, Aug. 2009._
 
 **C++:** bool **GuoLiu2009**(const cv::Mat &**src**, cv::Mat &**dst**,const int **ClassMatrixSize**)
 
@@ -93,7 +94,9 @@ Example:
 -
 ### [dotdiffusion] LippensPhilips2007
 Halftone image with green noise dot diffusion pattern.<br>
-**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE/IS&T - The International Society for Optical Engineering, vol. 6497, no. 64970V, 2007._<br>
+
+**[Reference]** _S. Lippens and W. Philips, "Green-noise halftoning with dot diffusion," in Proc. SPIE - The International Society for Optical Engineering, 2007._<br>
+
 **[Additional setting]** hysteresis=0. is proposed by paper which is set in function 
 
 **C++:** bool **LippensPhilips2007**(const cv::Mat &**src**, cv::Mat &**dst**)
@@ -109,7 +112,8 @@ Example:
 -
 ### [errordiffusion] ZhouFang2003
 Halftone image with error diffusion technique.<br>
-**[Reference]** _B. Zhou and X. Fang, "Improving mid-tone quality of variable coefficient error diffusion using threshold modulation," ACM Trans. on Graphics, 2003._
+
+**[Reference]** _B. Zhou and X. Fang, "Improving mid-tone quality of variable coefficient error diffusion using threshold modulation," ACM Trans. on Graphics, vol. 22, no. 3, pp. 437-444, July 2003._
 
 **C++:** bool **ZhouFang2003**(const cv::Mat &**src**, cv::Mat &**dst**)
 
@@ -121,11 +125,11 @@ Example:
 
     ZhouFang2003(src,dst);
 
-
 -
 ### [iterative] dualmetricDBS2002
 Generate halftone image with two metrices.<br>
-**[Reference]** _S. H. Kim and J. P. Allebach, "Impact of HVS models on model-based halftoning," IEEE Trans. Image Processing, vol. 11, no. 3, March 2002._<br>
+
+**[Reference]** _S. H. Kim and J. P. Allebach, “Impact of HVS models on model-based halftoning,” IEEE Trans. Image Processing, vol. 11, no. 3, pp. 258-269, March 2002._<br>
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
@@ -142,7 +146,7 @@ Example:
 -
 ### [errordiffusion] Ostromoukhov2001
 Halftone image with error diffusion technique.<br>
-**[Reference]** _V. Ostromoukhov, "A simple and efficient error diffusion algorithm," in proc. Of SIGGRAPH, 2001._
+**[Reference]** _V. Ostromoukhov, "A simple and efficient error-diffusion algorithm," in Proc. SIGGRAPH, pp. 567-572, 2001._
 
 **C++:** bool **Ostromoukhov2001**(const cv::Mat &**src**, cv::Mat &**dst**)
 
@@ -157,7 +161,8 @@ Example:
 -
 ### [dotdiffusion] MeseVaidyanathan2000
 Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _M. Mese and P. P. Vaidyanathan, “Optimized halftoning using dot diffusion and methods for inverse halftoning,” IEEE Trans. Image Processing, 9(4), pp. 691-709, Apr. 2000._
+
+**[Reference]** _M. Mese and P. P. Vaidyanathan, “Optimized halftoning using dot diffusion and methods for inverse halftoning,” IEEE Trans. Image Processing, vol. 9, no. 4, pp. 691-709, April 2000._
 
 **C++:** bool **MeseVaidyanathan2000**(const cv::Mat &**src**, cv::Mat &**dst**, int **ClassMatrixSize** = 8)
 
@@ -173,6 +178,7 @@ Example:
 -
 ### [ordereddithering] KackerAllebach1998
 Halftone image with ordered dithering technique.<br>
+
 **[Reference]** _D. Kacker and J. P. Allebach, "Aperiodic micro screen design using DBS and training," in Proc. SPIE - The International Society for Optical Engineering, vol. 3300, pp. 386-397, 1998._<br>
 **[Additional setting]** Four dither arrays of size 32x32 are adopted in this function.
 
@@ -215,7 +221,8 @@ Example:
 -
 ### [errordiffusion] ShiauFan1996
 Halftone image with error diffusion technique.<br>
-**[Reference]** _J. N. Shiau and Z. Fan, “A set of easily implementable coefficients in error diffusion with reduced worm artifacts,” SPIE, 2658: 222-225, 1996.._
+
+**[Reference]** _J.-N. Shiau and Z. Fan, “Set of easily implementable coefficients in error diffusion with reduced worm artifacts,” in Proc. SPIE - The International Society for Optical Engineering, vol. 2658, pp. 222-225, 1996._
 
 **C++:** bool **ShiauFan1996**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
 
@@ -231,7 +238,8 @@ Example:
 -
 ### [dotdiffusion] Knuth1987
 Halftone image with the following dot diffusion technique:<br>
-**[Reference]** _D. E. Knuth, “Digital halftones by dot diffusion,” ACM Trans. Graph., 6(4), Oct. 1987._
+
+**[Reference]** _D. E. Knuth, “Digital halftones by dot diffusion,” ACM Trans. Graphics, vol. 6, no. 4, Oct. 1987._
 
 **C++:** bool **Knuth1987**(const cv::Mat &**src**, cv::Mat &**dst**)
 
@@ -246,6 +254,7 @@ Example:
 -
 ### [ordereddithering] Ulichney1987
 Halftone image with ordered dithering technique.<br>
+
 **[Reference]** _R. Ulichney, Digital halftoning, Cambridge, MA: MIT Press, 1987._
 
 **C++:** bool **Ulichney1987**(const cv::Mat &**src**, cv::Mat &**dst**, DitherArray_TYPE **odtype** = DispersedDot)
@@ -262,7 +271,8 @@ Example:
 -
 ### [errordiffusion] Stucki1981
 Halftone image with error diffusion technique.<br>
-**[Reference]** _P. Stucki, “MECCA-A multiple-error correcting computation algorithm for bilevel image hardcopy reproduction,” Res. Rep. RZ1060, IBM Res. Lab., Zurich, Switzerland, 1981._
+
+**[Reference]** _P. Stucki, “Mecca-a multiple-error correcting computation algorithm for bilevel image hardcopy reproduction,” Research Report RZ1060, IBM Research Laboratory, 1981._
 
 **C++:** bool **Stucki1981**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
 
@@ -278,7 +288,8 @@ Example:
 -
 ### [errordiffusion] Jarvis1976
 Halftone image with error diffusion technique.<br>
-**[Reference]** _J. F. Jarvis, C. N. Judice, and W. H. Ninke, “A survey of techniques for the display of continuous-tone pictures on bilevel displays,” Comp. Graph. Image Proc., 5(1), pp. 13-40, 1976._
+
+**[Reference]** _J. F. Jarvis, C. N. Judice, and W. H. Ninke, “A survey of techniques for the display of continuous-tone pictures on bilevel displays,” Comp. Graph. Image Proc., vol. 5, no. 1, pp. 13-40, 1976._
 
 **C++:** bool **Jarvis1976**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE = **scan_type** = Raster)
 
@@ -294,7 +305,8 @@ Example:
 -
 ### [errordiffusion] FloydSteinberg1975
 Halftone image with error diffusion technique.<br>
-**[Reference]** _R. W. Floyd and L. Steinberg, “An adaptive algorithm for spatial gray scale,” in proc. SID 75 Digest. Society for information Display, pp. 36-37, 1975._
+
+**[Reference]** _R. W. Floyd and L. Steinberg, “An adaptive algorithm for spatial gray scale,” in Proc. SID 75 Digest. Society for information Display, pp. 36-37, 1975._
 
 **C++:** bool **FloydSteinberg1975**(const cv::Mat &**src**, cv::Mat &**dst**, ScanOrder_TYPE **scan_type** = Raster)
 
