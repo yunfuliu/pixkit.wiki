@@ -12,7 +12,7 @@ Example:
 
     medianfilter(src,dst,cv::Size(3,3));
 ### PGF
-**[nickname]** Peer Group Filtering (FBF)
+**[nickname]** Peer Group Filtering (PGF)
 
 **[reference]** Y. Deng, S.Kenney, M.S.Moore and B. S.Manjunath, "Peer group filtering and perceptual color image quantization", Proc. IEEE International Symposium on Circuits and Systems VLSI , (ISCAS'99), Orlando, FL,  vol 4, pp.21-4 , June 1999.
 
