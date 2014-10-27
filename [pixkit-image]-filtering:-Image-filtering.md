@@ -14,13 +14,13 @@ Example:
 
 
 ### PGF1999
-A brief introduction of your function.
+Filtering with denoisng impulse noise.
 
 **[Abbr]** Peer group filtering (PGF)
 
 **[Reference]** _Y. Deng, S.Kenney, M.S.Moore and B. S.Manjunath, "Peer group filtering and perceptual color image quantization", Proc. IEEE International Symposium on Circuits and Systems VLSI , (ISCAS'99), Orlando, FL,  vol 4, pp.21-4 , June 1999._
 
-**[Developer]** Your name (your email)
+**[Developer]** Chi-Yi,Wu (f3217654@gmail.com)
 
 **C++:** bool filtering::**PGF1999**(const cv::Mat &**src**,cv::Mat &**dst**,int &**blocksize**,double &**sigma**,int &**alpha**)
 
