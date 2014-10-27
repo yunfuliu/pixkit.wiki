@@ -14,15 +14,15 @@ Example:
 
 
 ### PGF1999
-Filtering with denoisng impulse noise.
+Impulse noise denoising process.
 
 **[Abbr]** Peer group filtering (PGF)
 
 **[Reference]** _Y. Deng, S.Kenney, M.S.Moore and B. S.Manjunath, "Peer group filtering and perceptual color image quantization", Proc. IEEE International Symposium on Circuits and Systems VLSI , (ISCAS'99), Orlando, FL,  vol 4, pp.21-4 , June 1999._
 
-**[Developer]** Chi-Yi,Wu (f3217654@gmail.com)
+**[Developer]** Chi-Yi Wu (f3217654@gmail.com)
 
-**C++:** bool filtering::**PGF1999**(const cv::Mat &**src**,cv::Mat &**dst**,int &**blocksize**,double &**sigma**,int &**alpha**)
+**C++:** bool filtering::**PGF1999**(const cv::Mat &**src**,cv::Mat &**dst**,int &**blocksize**,double &**sigma**=1.,int &**alpha**=16)
 
 Parameters: 
 * **src** - The source image, could be gray or color image. 
@@ -33,7 +33,7 @@ Parameters:
 
 Example:
 
-    PGF1999(src,dst,3,1.0,16);
+    PGF1999(src,dst,3);
 
 
 ### FBF
