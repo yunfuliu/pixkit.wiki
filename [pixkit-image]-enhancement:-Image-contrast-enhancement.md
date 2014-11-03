@@ -63,26 +63,24 @@ Example:
 
 
 ### [local]  MSRCP2014
-Local contrast enhancement.
+A local contrast enhancement method. It takes single channel of a color image for enhancement, thus consuming less times during process in contrast to former arts.  
 
-**[Abbr]** Multiscale retinex on intensity channel(including Simplest Color Balance)
+**[Abbr]** Multiscale retinex on intensity channel (MSRCP including Simplest Color Balance)
 
-**[Reference]** Ana Bel´en Petro1, Catalina Sbert2, Jean-Michel Morel3
-, "Multiscale Retinex," Image Processing On Line, 2014
+**[Reference]** _Ana Bel´en Petro1, Catalina Sbert2, Jean-Michel Morel3
+, "Multiscale Retinex," Image Processing On Line, 2014._
 
 **[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
 
-**C++:** bool MSRCP2014(const cv::Mat &**src**,cv::Mat &**dst**)
+**C++:** bool enhancement::local::**MSRCP2014**(const cv::Mat &**src**,cv::Mat &**dst**)
 
 Parameters:
-* **src** - The source image.
-* **dst** - The destination image.
+* **src** - The source image in only CV_8UC3 format (color image). 
+* **dst** - The destination image with identical format as that of **src**.
 
 Example:
 
-    MSRCP2014(src,dst);
-
-
+    enhancement::local::MSRCP2014(src,dst);
 
 
 ### [local] WangZhengHuLi2013
