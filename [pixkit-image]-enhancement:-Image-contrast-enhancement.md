@@ -65,7 +65,7 @@ Example:
 ### [local]  MSRCP2014
 A local contrast enhancement method. It takes single channel of a color image for enhancement, thus consuming less time during process in contrast to former arts.  
 
-**[Abbr]** Multiscale retinex with chromaticity preservation (process in intensity channel,including Simplest Color Balance)
+**[Abbr]** Multiscale retinex with chromaticity preservation (MSRCP, processed in intensity channel, including simplest color balance)
 
 **[Reference]** _Ana Bel´en Petro1, Catalina Sbert2, Jean-Michel Morel3
 , "Multiscale Retinex," Image Processing On Line, 2014._
