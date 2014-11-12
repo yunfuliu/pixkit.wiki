@@ -156,15 +156,16 @@ Get averaged power spectrum density by DFT.
 
 **[Reference]** _M. S. Bartlett, "The spectral analysis of two-dimensional point processes," Biometrika, Dec. 1964._
 
-**C++:** bool spectralAnalysis_Bartlett(cv::InputArray &_src,cv::OutputArray &_dst)
+**C++:** bool qualityassessment::**spectralAnalysis_Bartlett**(cv::InputArray &**_src**,cv::OutputArray &**_dst**,const int **rounds**=10)
 
 Parameters:
-* **_src** - The source inputArray, and its height should be 10x of its width.
+* **_src** - The source inputArray, and its height should be *rounds*x of its width.
 * **_dst** - The destination inputArray, and its size should be _src's width*width, a square image.
+* **rounds** - Ratio of image's height/width. It's default at 10.
 
 Example:
 
-    spectralAnalysis_Bartlett(_src,_dst);
+    qualityassessment::spectralAnalysis_Bartlett(_src,_dst);
 
 
 ### SSIM
