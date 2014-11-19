@@ -105,7 +105,7 @@ Example:
 
 
 ### [local] POHE2013
-High efficient local contrast enhancement method.
+High efficient regional contrast enhancement method.
 
 **[Abbr]** Parametric-oriented histogram equalization (POHE)
 
@@ -113,20 +113,20 @@ High efficient local contrast enhancement method.
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
 
-**C++:** bool POHE2013(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blockSize**,cv::Mat &**sum**=cv::Mat(),cv::Mat &**sqsum**=cv::Mat())
+**C++:** bool enhancement::local::**POHE2013**(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **blockSize**,cv::Mat &**sum**=cv::Mat(),cv::Mat &**sqsum**=cv::Mat())
 
 Parameters:
-* **src** - The source image. Grayscale image only. 
-* **dst** - The destination image.
+* **src** - The source image. It supports CV_8UC1, CV_8UC3, and CV_32FC1 these types. 
+* **dst** - The destination image of the **src**'s type.
 * **blockSize** - Block size. Only odd size is available, and it should < the size of **src**.
 * **sum and sqsum** - If these two are empty, function will calculate integral images by itself; if not, this function will ignore the calculation and pass to enhancement directly. 
 
 Example:
 
-    POHE2013(src,dst,cv::Size(127,127));
+    enhancement::local::POHE2013(src,dst,cv::Size(127,127));
     // or
-    cv::integral(src,sum,sqsum,CV_64FC1);
-    POHE2013(src,dst,cv::Size(127,127),sum,sqsum);
+    cv::integral(src,sum,sqsum,CV_64FC1); // for grayscale image only
+    enhancement::local::POHE2013(src,dst,cv::Size(127,127),sum,sqsum);
 
 
 ### [local]  Kimori2013
