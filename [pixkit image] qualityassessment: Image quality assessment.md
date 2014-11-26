@@ -63,7 +63,7 @@ An index of evaluating contrast improvement
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
-**C++:** bool qualityassessment::**CII**(const cv::Mat &**src1**,const cv::Mat &**src2**)
+**C++:** float qualityassessment::**CII**(const cv::Mat &**src1**,const cv::Mat &**src2**)
 
 Parameters: 
 * **src1** - The source image 1.
