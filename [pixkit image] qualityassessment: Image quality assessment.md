@@ -110,7 +110,7 @@ Calculate the image similarity by human vision PSNR. In this implementation, the
 
 **[Abbr]** Human visual PSNR (HPSNR)
 
-**C++:** float qualityassessment::**HPSNR**(const cv::Mat &**src1**,const cv::Mat &**src2**,const int **ksize**=9)
+**C++:** float qualityassessment::**HPSNR**(const cv::Mat &**src1**,const cv::Mat &**src2**,const int **ksize**=7)
 
 Parameters:
 * **src1** - The source 1 image. It can be CV_8UC1 or CV_32FC1.
