@@ -17,8 +17,7 @@ Example:
 
     float eme = EME(src,cv::Size(3,3),1);
 
-
-
+-
 ### TEN
 It is able to describe whether some artificial texture appear or not.
 
@@ -36,8 +35,7 @@ Example:
 
     float ten = TEN(src);
 
-
-
+-
 ### AMBE
 Used to estimate the difference between two images (!!!the lower the better).
 
@@ -55,7 +53,7 @@ Example:
 
     float ambe = AMBE(src1,src2);
 
-
+-
 ### CII
 An index of evaluating contrast improvement
 
@@ -75,7 +73,7 @@ Example:
 
     qualityassessment::CII(src1,src2);
 
-
+-
 ### SNS
 Evaluate speckle noise strength. Range is from 0% to 100%.
 
@@ -96,32 +94,27 @@ Example:
     qualityassessment::SNS(src1b);
 
 
+-
 ### PSNR
-Calculate image similarity by psnr. 
+Estimate the similarity between two matrices by PSNR.
 
-**[nickname]** PSNR
-
-**C++:** float PSNR(const cv::Mat &**src1**,const cv::Mat &**src2**)
+**C++:** float qualityassessment::**PSNR**(const cv::Mat &**src1**,const cv::Mat &**src2**)
 
 Parameters:
-* **src1** - The source 1 image.
-* **src2** - The source 2 image.
+* **src1** - The source 1 image. It can be CV_8UC1 or CV_32FC1.
+* **src2** - The source 2 image. It can be CV_8UC1 or CV_32FC1.
 
-Example:
-
-    float psnr = PSNR(src1,src2);
-
-
+-
 ### HPSNR
-Calculate image similarity by human vision system PSNR. In this implementation, the Gaussian kernel of size **ksize** is used.
+Calculate the image similarity by human vision PSNR. In this implementation, the Gaussian kernel of size **ksize** is used.
 
-**[Abbr]** Human visual system PSNR (HPSNR)
+**[Abbr]** Human visual PSNR (HPSNR)
 
 **C++:** float qualityassessment::**HPSNR**(const cv::Mat &**src1**,const cv::Mat &**src2**,const int **ksize**=9)
 
 Parameters:
-* **src1** - The source 1 image.
-* **src2** - The source 2 image.
+* **src1** - The source 1 image. It can be CV_8UC1 or CV_32FC1.
+* **src2** - The source 2 image. It can be CV_8UC1 or CV_32FC1.
 * **ksize** - The used kernel size of the Gaussian kernel. This size should be odd. The definition of the equivalent sigma (standard deviation) please see [here](http://docs.opencv.org/modules/imgproc/doc/filtering.html?highlight=getgaussian#Mat getGaussianKernel(int ksize, double sigma, int ktype)).
 
 Example:
@@ -148,7 +141,7 @@ Example:
 
     GaussianDiff(src1,src2,sd);
 
-
+-
 ### spectralAnalysis_Bartlett
 Get average power spectrum density by DFT.
 
@@ -167,7 +160,7 @@ Example:
 
     qualityassessment::spectralAnalysis_Bartlett(_src,_dst,Size(128,128));
 
-
+-
 ### SSIM
 Structural Similarity Image Quality Assessment for grayscale images.
 
@@ -185,7 +178,7 @@ Example:
 
     float ssim = SSIM(src1,src2);
 
-
+-
 ###MSSIM
 Structural Similarity Image Quality Assessment with HVS filter for grayscale images.
 
@@ -205,7 +198,7 @@ Example:
 
     float mssim = MSSIM(src1,src2);
 
-
+-
 ###MS_SSIM
 Structural Similarity Image Quality Assessment with HVS filter for grayscale images.
 
