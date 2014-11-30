@@ -3,7 +3,7 @@ Please go [Pages](https://github.com/yunfuliu/pixkit/wiki/_pages) for function d
 
 ---------------------------------------
 
-For editors, please follow our format below to contribute your function instructions:
+For editors, please follow our format below to contribute your function instructions. Basically, it describes the **interface** of each function for the summary of how it's used: what are the parameters? What does the function do? And what is the return value? An interface is "clean" if it is _"as simple as possible, but not simpler. (Einstein)"_
 
 ---------------------------------------
 
@@ -24,6 +24,7 @@ Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
 * **blocksize** - Size of the considered neighborhood. Size should be odd value (unit: number of pixels).
+* **return value** - true and false denotes that works successfully or not. 
 
 Example:
 
