@@ -20,7 +20,7 @@ Example:
 -
 
 ### DE
-DE measures the amount of information in an image: a high DE indicates that the image contains more variations and conveys more information.
+DE measures the amount of information in an image: a high DE indicates that the image contains more variations and conveys more information. Basically, the higher, the better.
  
 **[nickname]** discrete entropy(DE)
 
