@@ -3,8 +3,8 @@ DE measures the amount of information in an image: a high DE indicates that the 
  
 **[nickname]** discrete entropy(DE)
 
-**[Reference]** _
-1.C. E. Shannon, “A mathematical theory of communication,” Bell Syst. Tech. J., vol. 27, pp. 623–656, Oct. 1948.
+**[Reference]** 
+1.C. E. Shannon, “A mathematical theory of communication,” _Bell Syst. Tech. J_., vol. 27, pp. 623–656, Oct. 1948.
 2.Chulwoo Lee, Chul Lee and Chang-Su Kim, "Contrast Enhancement Based on Layered Difference Representation of 2D Histograms," _IEEE Trans. Image Processing_., vol.22, no. 12, pp.5372-5384, Dec 2013.
 
 **C++:** float Entropy(const cv::Mat &src1)
