@@ -12,6 +12,7 @@ S. Wang, J. Zheng, H. Hu, and B. Li, “Naturalness preserved enhancement algori
 Parameters:
 * **src1** - The original input CV_8UC1 image
 * **src2** - The enhanced version of src1
+
 Example:
 
     float LOE= LOE(src1,src2);
