@@ -1,3 +1,23 @@
+### LOE
+Since the relative order of lightness represents the light source directions and the lightness variation, the naturalness of an enhanced image is related to the relative order of lightness in different local areas. The LOE is therefore based on the lightness order error between the original image I and its enhanced version Ie to assess the naturalness.
+ 
+**[nickname]** lightness-order-error(LOE)
+
+**[Reference]** 
+
+S. Wang, J. Zheng, H. Hu, and B. Li, “Naturalness preserved enhancement algorithm for non-uniform illumination image,” _IEEE Trans. Images Process._, vol. 22, no. 9. Sep. 2013. 
+
+**C++:** float LOE(const cv::Mat &src1,const cv::Mat &src2)
+
+Parameters:
+* **src1** - The original input CV_8UC1 image
+* **src2** - The enhanced version of src1
+Example:
+
+    float LOE= LOE(src1,src2);
+
+-
+
 ### DE
 DE measures the amount of information in an image: a high DE indicates that the image contains more variations and conveys more information.
  
@@ -7,12 +27,12 @@ DE measures the amount of information in an image: a high DE indicates that the 
 
 1.C. E. Shannon, “A mathematical theory of communication,” _Bell Syst. Tech. J_., vol. 27, pp. 623–656, Oct. 1948.
 
-2.Chulwoo Lee, Chul Lee and Chang-Su Kim, "Contrast Enhancement Based on Layered Difference Representation of 2D Histograms," _IEEE Trans. Image Processing_., vol.22, no. 12, pp.5372-5384, Dec 2013.
+2.Chulwoo Lee, Chul Lee and Chang-Su Kim, "Contrast Enhancement Based on Layered Difference Representation of 2D Histograms," _IEEE Trans. Image Process_., vol.22, no. 12, pp.5372-5384, Dec 2013.
 
 **C++:** float Entropy(const cv::Mat &src1)
 
 Parameters:
-* **src** - The input CV_8UC1 image
+* **src1** - The input CV_8UC1 image
 
 Example:
 
