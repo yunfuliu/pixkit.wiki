@@ -1,3 +1,26 @@
+### DE
+DE measures the amount of information in an image: a high DE indicates that the image contains more variations and conveys more information.
+ 
+**[nickname]** discrete entropy(DE)
+
+**[Reference]** _
+1.C. E. Shannon, “A mathematical theory of communication,” Bell Syst. Tech. J., vol. 27, pp. 623–656, Oct. 1948.
+2.Chulwoo Lee, Chul Lee and Chang-Su Kim, "Contrast Enhancement Based on Layered Difference Representation of 2D Histograms," _IEEE Trans. Image Processing_., vol.22, no. 12, pp.5372-5384, Dec 2013.
+
+**C++:** float Entropy(const cv::Mat &src1)
+
+Parameters:
+* **src** - The input CV_8UC1 image
+
+Example:
+
+    float entropy = Entropy(src1);
+
+-
+
+
+
+
 ### EME
 Usually used to estimate contrast of an image, and it can evaluate naturalness and uniform lighting.
  
