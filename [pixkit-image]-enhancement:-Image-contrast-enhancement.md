@@ -78,6 +78,7 @@ Parameters:
 * **src** - The source image in only CV_8UC3 format (color image). 
 * **dst** - The destination image with identical format as that of **src**.
 * **RetinexScales** - three input scale. Small scale: < 20. mid scale: < 200 & >20. Large scale: > 200 & < 256.
+
 Example:
 
     enhancement::local::MSRCP2014(src,dst);
