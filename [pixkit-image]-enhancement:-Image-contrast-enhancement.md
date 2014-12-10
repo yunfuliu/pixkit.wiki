@@ -81,7 +81,7 @@ Parameters:
 
 Example:
 
-    enhancement::local::MSRCP2014(src,dst);
+    enhancement::local::MSRCP2014(src,dst,RetinexScales);
 
 
 ### [local] WangZhengHuLi2013
@@ -465,6 +465,5 @@ Parameters:
 Example:
 
     	SimplestColorBalance(RetinexOut,RetinexOut,0.01,0.01);
-
 
 
