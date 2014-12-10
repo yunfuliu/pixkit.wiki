@@ -72,7 +72,7 @@ A local contrast enhancement method. It takes single channel of a color image fo
 
 **[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
 
-**C++:** bool enhancement::local::**MSRCP2014**(const cv::Mat &**src**,cv::Mat &**dst**,const int  &** *RetinexScales **)
+**C++:** bool enhancement::local::**MSRCP2014**(const cv::Mat &**src**,cv::Mat &**dst**,const int  &**  *RetinexScales **)
 
 Parameters:
 * **src** - The source image in only CV_8UC3 format (color image). 
