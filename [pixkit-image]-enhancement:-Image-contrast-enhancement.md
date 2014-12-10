@@ -443,3 +443,27 @@ Parameters:
 Example:
 
     CLAHEnon1987(src,dst,cv::Size(8,8));
+
+
+### [local]  SimplestColorBalance
+
+**[Abbr]** It corrects underexposed images, or images taken in artificial lights or special natural lights in a simple way.
+
+**[Reference]** Nicolas Limare, Jose-Luis Lisani, Jean-Michel Morel, Ana Belén Petro, and Catalina Sbert, Simplest Color Balance, Image Processing On Line, 1 (2011). http://dx.doi.org/10.5201/ipol.2011.llmps-scb
+
+**[Developer]** Jin-Yu Syue (mystory442t@hotmail.com)
+
+**C++:** bool SimplestColorBalance(const cv::Mat ori,cv::Mat ret,float upperthresh,float lowerthresh)
+
+Parameters:
+* **src** - The source image.
+* **dst** - The destination image. The type is CV_32FC1 and the scale is between 0-255. 
+* **upperthresh** - Input value 1~0. 0.01 is recommended.
+* **lowerthresh** - Input value 1~0. 0.01 is recommended.
+
+Example:
+
+    	SimplestColorBalance(RetinexOut,RetinexOut,0.01,0.01);
+
+
+
