@@ -20,9 +20,9 @@ Example:
 -
 
 ### DE
-DE measures the amount of information in an image: a high DE indicates that the image contains more variations and conveys more information. Basically, the higher, the better.
+DE(discrete entropy)measures the amount of information in an image: a high DE indicates that the image contains more variations and conveys more information. Basically, the higher, the better.
  
-**[nickname]** discrete entropy(DE)
+**[nickname]** DE
 
 **[Reference]** 
 
@@ -30,7 +30,7 @@ DE measures the amount of information in an image: a high DE indicates that the 
 
 2.Chulwoo Lee, Chul Lee and Chang-Su Kim, "Contrast Enhancement Based on Layered Difference Representation of 2D Histograms," _IEEE Trans. Image Process_., vol.22, no. 12, pp.5372-5384, Dec 2013.
 
-**C++:** float Entropy(const cv::Mat &src1)
+**C++:** float DE(const cv::Mat &src1)
 
 Parameters:
 * **src1** - The input CV_8UC1 image
