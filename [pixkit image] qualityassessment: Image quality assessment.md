@@ -1,7 +1,7 @@
 ### LOE
 Since the relative order of lightness represents the light source directions and the lightness variation, the naturalness of an enhanced image is related to the relative order of lightness in different local areas. The LOE is therefore based on the lightness order error between the original image I and its enhanced version Ie to assess the naturalness. Basically, the lower, the better.
  
-**[nickname]** lightness-order-error(LOE)
+**[nickname]** LOE(lightness-order-error)
 
 **[Reference]** 
 
@@ -22,7 +22,7 @@ Example:
 ### DE
 DE(discrete entropy)measures the amount of information in an image: a high DE indicates that the image contains more variations and conveys more information. Basically, the higher, the better.
  
-**[nickname]** DE
+**[nickname]** DE(discrete entropy)
 
 **[Reference]** 
 
@@ -37,7 +37,7 @@ Parameters:
 
 Example:
 
-    float entropy = Entropy(src1);
+    float entropy = DE(src1);
 
 -
 
