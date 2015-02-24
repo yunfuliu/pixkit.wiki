@@ -193,14 +193,15 @@ Get average power spectrum density by DFT.
 
 **[Reference]** _M. S. Bartlett, "The spectral analysis of two-dimensional point processes," Biometrika, Dec. 1964._
 
-**C++:** bool qualityassessment::**spectralAnalysis_Bartlett**(cv::InputArray &**_src**,cv::OutputArray &**_dst**,const cv::Size **specSize**,const int **rounds**=10,const bool **rand_sample**=false)
+**C++:** bool qualityassessment::**spectralAnalysis_Bartlett**(cv::InputArray &**_src**,cv::OutputArray &**_dst1f**,const cv::Size **specSize**,const int **rounds**=10,const bool **rand_sample**=false,bool **flag_display**=true)
 
 Parameters:
 * **_src** - The source inputArray, and its height should be *rounds*x of its width.
-* **_dst** - The destination inputArray, and its size should be _src's width*width, a square image.
+* **_dst1f** - The destination inputArray, and its size should be _src's width*width, a square image.
 * **specSize** - Size of the **_dst**.
 * **rounds** - Number of samples onto **_src**. It's default at 10.
 * **rand_sample** - If false, it uses the conventional way of Bartlett's method for the power spectrum density (psd), and the **_src**'s height/width should equal to **rounds**. If true, randomly sample in **_src** **rounds** times for the average. 
+* **flag_display** - If true, the output will be processed by log and normalized to emphasize the details of spectrum. If false, raw data will be generated.
 
 Example:
 
