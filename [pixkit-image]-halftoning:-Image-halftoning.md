@@ -22,7 +22,7 @@ Parameters:
 Example:
 
     CNADDCT ct;
-    ct.generation();
+    ct.generation(cv::Size(256, 256));
     NADD2013(src,dst,ct);
 
 -
