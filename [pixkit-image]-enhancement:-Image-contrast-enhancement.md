@@ -216,6 +216,8 @@ Example:
 ### [global] MaryKim2008
 Global contrast enhancement.
 
+**[Abbr]** Recursively separated and weighted histogram equalization (RSWHE)
+
 **[Reference]** _Mary Kim and Min Gyo Chung, "Recursively Separated and Weighted Histogram Equalization for Brightness Preservation and Contrast Enhancement," 2008._
 
 **[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
