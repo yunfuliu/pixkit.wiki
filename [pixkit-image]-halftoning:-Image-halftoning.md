@@ -1,3 +1,26 @@
+### [dotdiffusion] LiuGuo2015
+Halftone image with the following dot diffusion technique:<br>
+**[Reference]** _Y. F. Liu and J. M. Guo, "Dot-Diffused Halftoning with Improved Homogeneity," IEEE Trans. Image Processing, vol. 24, no. 11, pp. 4581-4591, Nov. 2015._
+
+**C++:** class **CLiuGuo2015**(std::string **pth_resources**)
+
+Parameters:
+* **pth_resources** - Path to the trained resources. 
+
+Operations:
+* getPointList(const cv::Size **imgSize**)
+  - **imgSize** - Size of the image.
+* process(const cv::Mat &**src1b**, cv::Mat &**dst1b**)
+  - **src1b** - Source image. 
+  - **dst1b** - Destination image. 
+
+Example:
+
+    CLiuGuo2015 method("data/");
+    method.getPointList(cv::Size(512, 512));
+    method.process(src1b, dst1b);
+
+-
 ### [dotdiffusion] NADD2013
 Halftone image with the following dot diffusion technique:<br>
 **[Reference]** _Y. F. Liu and J. M. Guo, "New class tiling design for dot-diffused halftoning," IEEE Trans. Image Processing, vol. 22, no. 3, pp. 1199-1208, March 2013._
