@@ -5,7 +5,7 @@ Halftone image with the following dot diffusion technique:<br>
 **C++:** class **CLiuGuo2015**(std::string **pth_resources**)
 
 Parameters:
-* **pth_resources** - Path to the trained resources. 
+* **pth_resources** - Path to the trained resources. As for the resources, please indicate the path to `PIXKIT_ROOT/data/LiuGuo2015` for process. 
 
 Operations:
 * getPointList(const cv::Size **imgSize**)
