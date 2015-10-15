@@ -273,6 +273,7 @@ A Highly Efficient Perceptual Image Quality Index.
 
 **[Reference]** _Wufeng Xue, Lei Zhang, Xuanqin Mou and Bovik, A.C., "Gradient Magnitude Similarity Deviation: A Highly Efficient Perceptual Image Quality Index," Image Processing IEEE Transactions on Volume:23 Issue: 2 ,pp.684-695,Feb 2014._
 
+**[Developer]** Shih-Jie Lin (ggookey123@yahoo.com.tw)
 
 **C++:** float GMSD(const cv::Mat &src1,const cv::Mat &src2 , cv::Mat &dst)
 
@@ -284,4 +285,3 @@ Parameters:
 Example:
 
     float gmsd= GMSD(src1, src2, dst);
-
