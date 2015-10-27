@@ -126,3 +126,62 @@ Return Value:
 Example:
 
     BTC(src,dst,8);
+
+
+### CCC1986
+A color image compression technique. 
+
+**[Reference]** _G. Campbell, T. A. DeFanti, J. Frederiksen, S. A. Joyce, L. A. Leske, J. A. Lindberg, and D. J. Sandin, "Two bit/pixel full color encoding," ACM SIGGRAPH Computer Graphics, vol. 20, no. 4, pp. 215-223, Aug. 1986._
+
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
+ 
+**C++:** pixkit::comp::ColorBTC::**CCC1986**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+
+Parameters: 
+* **src3b** - The source image. It should be in CV_8UC3.
+* **dst3b** - The destination image. It will be the same type of **src3b**.
+* **BlockSize** - Block size. Only even is available.
+
+Example:
+
+    pixkit::comp::ColorBTC::CCC1986(src,dst,8);
+
+
+### FS_BMO2014
+A color image compression technique. 
+
+**[Reference]** _Y. C. Hu, I. C. Chang, K. Y. Liu, and C. L. Hung, "Improved color image coding schemes based on single bit map block truncation coding," Optical Engineering, vol. 53, no. 9, pp. 093104-093104, Sept. 2014._
+
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
+ 
+**C++:** pixkit::comp::ColorBTC::**FS_BMO2014**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**,int **MoreCompressFlag**=1,int **THBO**=15)
+
+Parameters: 
+* **src3b** - The source image. It should be in CV_8UC3.
+* **dst3b** - The destination image. It will be the same type of **src3b**.
+* **BlockSize** - Block size. Only even is available.
+* **MoreCompressFlag** - A great deal of storage cost can be saved with a slight image degradation if MoreCompressFlag = 1 and an adequate threshold THBO is used.
+* **THBO** - Threshold.
+
+Example:
+
+    pixkit::comp::ColorBTC::FS_BMO2014(src,dst,8);
+
+
+### IBTC_KQ2014
+A color image compression technique. 
+
+**[Reference]** _J. Mathews, M. S. Nair, and L. Jo, "A novel color image coding technique using improved BTC with k-means quad clustering," Advances in Signal Processing and Intelligent Recognition Systems, vol. 264, pp. 347-357, 2014._
+
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
+ 
+**C++:** pixkit::comp::ColorBTC::**IBTC_KQ2014**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+
+Parameters: 
+* **src3b** - The source image. It should be in CV_8UC3.
+* **dst3b** - The destination image. It will be the same type of **src3b**.
+* **BlockSize** - Block size. Only even is available.
+
+Example:
+
+    pixkit::comp::ColorBTC::IBTC_KQ2014(src,dst,8);
