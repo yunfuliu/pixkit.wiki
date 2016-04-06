@@ -200,7 +200,7 @@ Parameters:
 * **_dst1f** - The destination inputArray, and its size should be _src's width*width, a square image.
 * **specSize** - Size of the **_dst**.
 * **rounds** - Number of samples onto **_src**. It's default at 10.
-* **rand_sample** - If false, it uses the conventional way of Bartlett's method for the power spectrum density (psd), and the **_src**'s height/width should equal to **rounds**. If true, randomly sample in **_src** **rounds** times for the average. 
+* **rand_sample** - If false, it uses the conventional way of Bartlett's method for the power spectrum density (psd), and the **_src**'s height/width should equal to **rounds**. If true, randomly sample in **_src** **rounds** times for the average. If user want to calculate anisotropy, this parameter must set false.
 * **flag_display** - If true, the output will be processed by log to emphasize the details of spectrum. If false, raw data will be generated.
 
 Example:
