@@ -94,7 +94,7 @@ A color image compression technique.
 
 **[Developer]** Hong-Xuan Hung (s50199@kimo.com)
  
-**C++:** bool pixkit::comp::ColorBTC::**YangTsai1998**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **K**=256)
+**C++:** bool YangTsai1998(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **K**=256)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
@@ -135,16 +135,19 @@ A color image compression technique.
 
 **[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
  
-**C++:** pixkit::comp::ColorBTC::**CAMBTC1984**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+**C++:** bool CAMBTC1984(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
 * **BlockSize** - Block size.
 
+Return Value:
+* **bool** - If the function is complete correctly, it will return true. 
+
 Example:
 
-    pixkit::comp::ColorBTC::CAMBTC1984(src,dst,8);
+    comp::ColorBTC::CAMBTC1984(src,dst,8);
 
 
 ### CCC1986
@@ -154,16 +157,19 @@ A color image compression technique.
 
 **[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
  
-**C++:** pixkit::comp::ColorBTC::**CCC1986**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+**C++:** bool CCC1986(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
 * **BlockSize** - Block size.
 
+Return Value:
+* **bool** - If the function is complete correctly, it will return true. 
+
 Example:
 
-    pixkit::comp::ColorBTC::CCC1986(src,dst,8);
+    comp::ColorBTC::CCC1986(src,dst,8);
 
 
 ### CEBTC2010
