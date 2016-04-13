@@ -179,16 +179,19 @@ A color image compression technique.
 
 **[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
  
-**C++:** pixkit::comp::ColorBTC::**CEBTC2010**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+**C++:** bool CEBTC2010(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
 * **BlockSize** - Block size.
 
+Return Value:
+* **bool** - If the function is complete correctly, it will return true. 
+
 Example:
 
-    pixkit::comp::ColorBTC::CEBTC2010(src,dst,8);
+    comp::ColorBTC::CEBTC2010(src,dst,8);
 
 
 ### FS_BMO2014
@@ -198,7 +201,7 @@ A color image compression technique.
 
 **[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
  
-**C++:** pixkit::comp::ColorBTC::**FS_BMO2014**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**,int **MoreCompressFlag**=1,int **THBO**=15)
+**C++:** bool FS_BMO2014(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**,int **MoreCompressFlag**=1,int **THBO**=15)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
@@ -207,9 +210,12 @@ Parameters:
 * **MoreCompressFlag** - A great deal of storage cost can be saved with a slight image degradation if MoreCompressFlag = 1 and an adequate threshold THBO is used.
 * **THBO** - Threshold.
 
+Return Value:
+* **bool** - If the function is complete correctly, it will return true. 
+
 Example:
 
-    pixkit::comp::ColorBTC::FS_BMO2014(src,dst,8);
+    comp::ColorBTC::FS_BMO2014(src,dst,8);
 
 
 ### IBTC_KQ2014
@@ -219,16 +225,19 @@ A color image compression technique.
 
 **[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
  
-**C++:** pixkit::comp::ColorBTC::**IBTC_KQ2014**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+**C++:** bool IBTC_KQ2014(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
 * **BlockSize** - Block size.
 
+Return Value:
+* **bool** - If the function is complete correctly, it will return true. 
+
 Example:
 
-    pixkit::comp::ColorBTC::IBTC_KQ2014(src,dst,8);
+    comp::ColorBTC::IBTC_KQ2014(src,dst,8);
 
 
 ### CDDBTC2015
@@ -238,13 +247,16 @@ A color image compression technique.
 
 **[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
  
-**C++:** pixkit::comp::ColorBTC::**CDDBTC2015**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+**C++:** bool CDDBTC2015(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
 * **BlockSize** - Block size. It should be 4, 8, or 16.
 
+Return Value:
+* **bool** - If the function is complete correctly, it will return true. 
+
 Example:
 
-    pixkit::comp::ColorBTC::CDDBTC2015(src,dst,8);
+    comp::ColorBTC::CDDBTC2015(src,dst,8);
