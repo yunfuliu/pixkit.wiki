@@ -103,7 +103,7 @@ Parameters:
 
 Example:
 
-    comp::YangTsai1998(src,dst);
+    comp::ColorBTC::YangTsai1998(src,dst);
 
 
 ### BTC
