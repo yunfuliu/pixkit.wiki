@@ -94,7 +94,7 @@ A color image compression technique.
 
 **[Developer]** Hong-Xuan Hung (s50199@kimo.com)
  
-**C++:** bool comp::**YangTsai1998**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **K**=256)
+**C++:** bool pixkit::comp::ColorBTC::**YangTsai1998**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **K**=256)
 
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
@@ -128,6 +128,25 @@ Example:
     BTC(src,dst,8);
 
 
+### CAMBTC1984
+A color image compression technique. 
+
+**[Reference]** _M. Lema and O. R. Mitchell, “Absolute moment block truncation coding and its application to color images,” IEEE Trans. Communications, vol. 32, no. 10, pp. 1148-1157, Oct. 1984._
+
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
+ 
+**C++:** pixkit::comp::ColorBTC::**CAMBTC1984**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+
+Parameters: 
+* **src3b** - The source image. It should be in CV_8UC3.
+* **dst3b** - The destination image. It will be the same type of **src3b**.
+* **BlockSize** - Block size.
+
+Example:
+
+    pixkit::comp::ColorBTC::CAMBTC1984(src,dst,8);
+
+
 ### CCC1986
 A color image compression technique. 
 
@@ -140,11 +159,30 @@ A color image compression technique.
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
-* **BlockSize** - Block size. Only even is available.
+* **BlockSize** - Block size.
 
 Example:
 
     pixkit::comp::ColorBTC::CCC1986(src,dst,8);
+
+
+### CEBTC2010
+A color image compression technique. 
+
+**[Reference]** _J. Wang, K. Y. Min, J. W. Chong, “Cost effective block truncation coding for color image compression,” AISS, vol. 2, no. 3, pp. 91-98, Sept. 2010._
+
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
+ 
+**C++:** pixkit::comp::ColorBTC::**CEBTC2010**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+
+Parameters: 
+* **src3b** - The source image. It should be in CV_8UC3.
+* **dst3b** - The destination image. It will be the same type of **src3b**.
+* **BlockSize** - Block size.
+
+Example:
+
+    pixkit::comp::ColorBTC::CEBTC2010(src,dst,8);
 
 
 ### FS_BMO2014
@@ -159,7 +197,7 @@ A color image compression technique.
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
-* **BlockSize** - Block size. Only even is available.
+* **BlockSize** - Block size.
 * **MoreCompressFlag** - A great deal of storage cost can be saved with a slight image degradation if MoreCompressFlag = 1 and an adequate threshold THBO is used.
 * **THBO** - Threshold.
 
@@ -180,8 +218,27 @@ A color image compression technique.
 Parameters: 
 * **src3b** - The source image. It should be in CV_8UC3.
 * **dst3b** - The destination image. It will be the same type of **src3b**.
-* **BlockSize** - Block size. Only even is available.
+* **BlockSize** - Block size.
 
 Example:
 
     pixkit::comp::ColorBTC::IBTC_KQ2014(src,dst,8);
+
+
+### CDDBTC2015
+A color image compression technique. 
+
+**[Reference]** _J. M. Guo, H. Prasetyo, and N. J. Wang, “Effective image retrieval system using dot-diffused block truncation coding features,” IEEE Trans. Multimedia, DOI: 10.1109/TMM.2015.2449234, 2015._
+
+**[Developer]** Yu Cheng (god2346697@yahoo.com.tw)
+ 
+**C++:** pixkit::comp::ColorBTC::**CDDBTC2015**(const cv::Mat &**src3b**,cv::Mat &**dst3b**,const int **BlockSize**)
+
+Parameters: 
+* **src3b** - The source image. It should be in CV_8UC3.
+* **dst3b** - The destination image. It will be the same type of **src3b**.
+* **BlockSize** - Block size. It should be 4, 8, or 16.
+
+Example:
+
+    pixkit::comp::ColorBTC::CDDBTC2015(src,dst,8);
