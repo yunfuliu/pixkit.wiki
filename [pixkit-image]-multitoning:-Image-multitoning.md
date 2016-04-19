@@ -1,5 +1,5 @@
 ### iCLUDMS2016
-Stochastic, clustered dot multitone screening method.
+Stochastic, clustered dot multitone screening method. The screens used in paper are stored in `data/iCLUDMS2016/data_iCLUDMS2016.xml`.
 
 **[Abbr]** inter-iterative CLU-DMS.
 
@@ -27,7 +27,7 @@ Example:
     pixkit::multitoning::ordereddithering::iCLUDMS2016_genDitherArray(vec_DA1b,128,4,1.5,1.8); // setting to the `lion fish` shown in paper.
     pixkit::write_vecMat("vecmat.xml",vec_DA1b);
     // read screen
-    pixkit::read_vecMat("vecmat.xml",vec_DA1b);
+    pixkit::read_vecMat("vecmat.xml",vec_DA1b); // or pixkit::read_vecMat("data/iCLUDMS2016/data_iCLUDMS2016.xml",vec_DA1b) for the pretrained screens.
     pixkit::multitoning::ordereddithering::iCLUDMS2016(src,vec_DA1b,dst);
 ~~~
 -
