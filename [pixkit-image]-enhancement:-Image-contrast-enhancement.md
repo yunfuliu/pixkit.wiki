@@ -133,16 +133,16 @@ Example:
 ### [local]  Kimori2013
 Local contrast enhancement.
 
-**[Reference]** _Y. Kimori, “Morphological image processing for quantitative shape analysis of biomedical structures: Effective contrast enhancement,” Journal of Synchrotron Radiation, vol. 20, no. 6, pp. 848-853, 2013._
+**[Reference]** _Y. Kimori, “Morphological image processing for quantitative shape analysis of biomedical structures: effective contrast enhancement,” Journal of Synchrotron Radiation, vol. 20, no. 6, pp. 848-853, Sept. 2013._
 
 **[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
 
-**C++:** bool  **Kimori2013**(cv::Mat &**src**,cv::Mat &**dst**,cv::Size **B**, int **N** = 8)
+**C++:** bool  local::**Kimori2013**(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **B**, const int **N** = 8)
 
 Parameters:
 * **src** - The source image.
 * **dst** - The destination image.
-* **B** - Size of the structuring element `B`. 
+* **B** - Size of the structuring element `B`. Odd value is used in paper. 
 * **N** - Number of directions. Default value = 8 as defined in their work.
 
 Example:
@@ -465,5 +465,4 @@ Parameters:
 Example:
 
     	SimplestColorBalance(RetinexOut,RetinexOut,0.01,0.01);
-
 
