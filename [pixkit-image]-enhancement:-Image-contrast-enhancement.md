@@ -135,7 +135,7 @@ Local contrast enhancement.
 
 **[Reference]** _Y. Kimori, “Morphological image processing for quantitative shape analysis of biomedical structures: effective contrast enhancement,” Journal of Synchrotron Radiation, vol. 20, no. 6, pp. 848-853, Sept. 2013._
 
-**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw)
+**[Developer]** Jie-Cyun Yu (michec212@yahoo.com.tw), simplified by Yun-Fu Liu (yunfuliu@gmail.com)
 
 **C++:** bool  local::**Kimori2013**(const cv::Mat &**src**,cv::Mat &**dst**,const cv::Size **B**, const int **N** = 8)
 
