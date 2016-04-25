@@ -3,7 +3,7 @@ A regional histogram-based contrast enhancement method.
 
 **[Abbr]** local contrast enhancement utilizing bidirectional switching equalization of separated and clipped subhistograms (LCE-BSESCS).
 
-**[Reference]** _H. Ibrahim and S. C. Hoo, "Local contrast enhancement utilizing bidirectional switching equalization of separated and clipped subhistograms," Mathematical Problems in Engineering, 2014._
+**[Reference]** _H. Ibrahim and S. C. Hoo, “Local contrast enhancement utilizing bidirectional switching equalization of separated and clipped subhistograms,” Mathematical Problems in Engineering, vol. 2014, 2014._
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
@@ -465,4 +465,3 @@ Parameters:
 Example:
 
     	SimplestColorBalance(RetinexOut,RetinexOut,0.01,0.01);
-
