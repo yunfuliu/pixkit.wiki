@@ -3,7 +3,7 @@ Stochastic, clustered dot multitone screening method. The screens used in paper 
 
 **[Abbr]** inter-iterative CLU-DMS.
 
-**[Reference]** _Y. F. Liu and J. M. Guo, "Clustered-dot screen design for digital multitoning," IEEE Trans. Image Processing, to appear._
+**[Reference]** _Y. F. Liu and J. M. Guo, "Clustered-dot screen design for digital multitoning," IEEE Trans. Image Processing, vol. 25, no. 7, July 2016._
 
 **[Developer]** Yun-Fu Liu (yunfuliu@gmail.com)
  
